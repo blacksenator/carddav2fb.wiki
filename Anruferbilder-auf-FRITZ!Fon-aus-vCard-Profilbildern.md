@@ -2,6 +2,6 @@ Wenn die Profilbilder aus CardDAV-Kontakten als Anruferbilder in einem FRITZ!Fon
 
 Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 
-1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der Fritz!Box die Bilder gespeichert werden.
+1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der FRITZ!Box die Bilder gespeichert werden.
 
-2. Unter `'phonebook'` `'imagepath'` wird der Pfad angegeben, welcher im Telefonbuch auf den Speicherort auf der Fritz!Box verweist.
+2. Unter `'phonebook'` `'imagepath'` wird der Pfad angegeben, welcher im Telefonbuch auf den Speicherort auf der FRITZ!Box verweist.
