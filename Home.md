@@ -17,5 +17,6 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
 * [additional tags in the phone book](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-toleriert-auch-unbekannte-XML-Tags)
 * [implement the FRITZ!Box SSL certificate](https://github.com/BlackSenator/carddav2fb/wiki/SSL-Zertifikat-der-FRITZ!Box-installieren)
-* 
+* [CAPI in Windows registry](https://github.com/BlackSenator/carddav2fb/wiki/CAPI-in-der-Windows-Registry-aktivieren)
+* [usage FRITZ!Fax via VPN](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!fax-%C3%BCber-VPN-Verbindung-nutzen)
 
