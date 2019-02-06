@@ -5,7 +5,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 ## Basics
 * [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
 
-## Handling features:
+## Handling features
 
 * [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
 * [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
