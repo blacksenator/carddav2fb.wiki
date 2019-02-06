@@ -2,6 +2,9 @@
 
 Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in german speaking countries the following sites are only in german available.
 
+## Basics
+* [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
+
 ## Handling features:
 
 * [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
