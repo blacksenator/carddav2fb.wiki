@@ -15,4 +15,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 
 * [FRITZ!Box standard user](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box)
 * [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
+* [additional tags in the phone book](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-toleriert-auch-unbekannte-XML-Tags)
+* [implement the FRITZ!Box SSL certificate](https://github.com/BlackSenator/carddav2fb/wiki/SSL-Zertifikat-der-FRITZ!Box-installieren)
+* 
 
