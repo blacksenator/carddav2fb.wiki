@@ -4,10 +4,13 @@ Zur Vorbereitung sollten bzw. müssen folgende Schritte erfolgen:
 1. Übertragen Sie ggf. Daten aus dem bisher verwendeten FAX-Adressbuch in die Kontakte auf Ihrem CardDAV-Server.
 2. Speichern Sie Ihr FAX-Adressbuch (FritzAdr.dbf) in einem zentralen Ordner, der sowohl von carddav2fb, als auch von FRITZ!fax erreichbar ist. Es bietet sich an, den Ordner ´../[yourUSB_Stick]/FRITZ/mediabox´ zu im externen Speicher der FRITZ!Box zu verwenden.
 3. Löschen Sie die Dateien ´FritzAdr.dbk´ und ´FritzAdr.mdx´.
-4. Passen Sie die Zeile ´´´
+4. Passen Sie die Zeile
+´´´
     'fritzbox' => [
 
-        'fritzadr' => '/[YOURUSBSTICK]/FRITZ/mediabox'´´´ an
+        'fritzadr' => '/[YOURUSBSTICK]/FRITZ/mediabox'
+´´´
+an
 
 cardav2fb wird nun beim Upload des Telefonbuches auch das Adressbuch am angegeben Ort aktualisieren (überschreiben).
 
