@@ -1,3 +1,12 @@
-Welcome to my carddav2fb wiki!
+# Welcome to my carddav2fb wiki!
 
 Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in german speaking countries the following sites are only in german available.
+
+## Handling features:
+
+* [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
+* [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
+* [using quick dial numbers](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-in-CardDAV-speichern)
+* [using vanity numbers](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-in-CardDAV-speichern)
+* [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
+
