@@ -19,4 +19,4 @@ Alle anderen Kennzeichnungen oder Schreibweisen werden im Telefonbuch als **sons
 ],
 ```
 
-Unbekannte Werte (ohne Angabe einer Umschlüsselung) werden von carddav2fb mit dem Typ "default" versehen. Wenn also im Telefonbuch-Upload ein Rufnummer ungewollt als **sonstige** gekennzeichnet ist, muss die Umschlüsselung in der Konfiguration im Abschnitt `'phoneTypes'` entsprechend ergänzt werden.
+Unbekannte Werte (ohne Angabe einer Umschlüsselung) werden von carddav2fb mit dem Typ "default" versehen. Wenn also im Telefonbuch-Upload ein Rufnummer ungewollt als **sonstige** gekennzeichnet ist, muss die Umschlüsselung im Abschnitt `'phoneTypes'` entsprechend ergänzt werden.
