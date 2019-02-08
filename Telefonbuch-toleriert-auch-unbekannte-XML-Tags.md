@@ -3,8 +3,7 @@ Ein Kontakteintrag im FRITZ!Box Telefonbuch hat folgenden minimal notwendigen Au
 ```
 <?xml version="1.0"?>
 <phonebooks>
-    <phonebook owner="0" name="Telefonbuch">
-        ...
+    <phonebook owner="0" name="Telefonbuch">                 <!-- oder: owner=[n+1] name=[BEZEICHNUNG] -->
         <contact>
             <person>
                 <realName>[Name]</realName>
@@ -19,4 +18,5 @@ Ein Kontakteintrag im FRITZ!Box Telefonbuch hat folgenden minimal notwendigen Au
 ```
 Neben den weiteren XML-Tags, die man sich im heruntergeladenen Telefonbuch ansehen kann, können auch beliebige eigene Tags ergänzte werden.
 Selbstverständlich können solche Tags nicht von der FRITZ!Box selbst verarbeitet werden. Trotzdem bleiben solche Tags aus einem Upload erhalten und sind auch noch im anschließenden Download vorhanden.
+
 Carddav2fb macht sich dies zunutze, um z.B. die UID (unique ID) der vCard zu speichern. Diese Information wird u.a. verwendet, um eingebettet Links zu den Anruferbildern zu referenzieren.
