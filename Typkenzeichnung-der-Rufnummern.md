@@ -8,4 +8,4 @@ AVM verwendet für die Kennzeichnung der Rufnummern folgende Typen:
 
 Alle anderen Kennzeichnungen oder Schreibweisen werden im Telefonbuch als **sonstige** dargestellt.
 
-Übliche Typen der CardDAV-Server sind "VOICE", "HOME", "WORK", "FAX", "CELL" oder auch "MAIN". Unbekannte Quellwerte werden von carddav2fb mit dem Typ "default" versehen. Wenn also im Telefonbuch-Upload ein Rufnummer ungewollt als **sonstige** gekennzeichnet ist, muss die Umschlüsselung in der Konfiguration im Abschnitt `'phoneTypes'` entsprechend ergänzt werden.
+Übliche Typen der CardDAV-Server sind "VOICE", "HOME", "WORK", "FAX", "CELL" oder auch "MAIN". Unbekannte Werte (ohne Angabe einer Umschlüsselung) werden von carddav2fb mit dem Typ "default" versehen. Wenn also im Telefonbuch-Upload ein Rufnummer ungewollt als **sonstige** gekennzeichnet ist, muss die Umschlüsselung in der Konfiguration im Abschnitt `'phoneTypes'` entsprechend ergänzt werden.
