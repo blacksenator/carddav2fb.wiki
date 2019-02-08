@@ -1,5 +1,3 @@
-carddav2fb Update
-
 Um eine laufende Installation aktuelle zu halten ist wie folgt ein Update möglich:
 ```
 cd /your/path/to/carddav2fb
