@@ -3,7 +3,7 @@ Ein Kontakteintrag im FRITZ!Box Telefonbuch hat folgenden minimal notwendigen Au
 ```
 <?xml version="1.0"?>
 <phonebooks>
-    <phonebook owner="0" name="Telefonbuch">                 <!-- oder: owner=[n+1] name=[BEZEICHNUNG] -->
+    <phonebook owner="0" name="Telefonbuch">    <!-- oder: owner=[n+1] name=[BEZEICHNUNG] -->
         <contact>
             <person>
                 <realName>[Name]</realName>
