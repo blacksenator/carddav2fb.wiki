@@ -4,8 +4,12 @@ Dafür sprich auch noch folgender Punkt: FRITZ!Fon verwendet die Kurzwahlen `**7
 Pro Kontakt kann jeweils eine der Rufnummern einer Kurzwahl zugeordnet werden. Ein Prüfung auf einmalige Verwendung der Kurzwahl findet in der GUI der FRITZ!Box statt . Den Präfix `**70` bzw. `**7` fügt FRITZ!Box intern hinzu. 
 
 Eine derartige Information kann in einer vCard bzw. auf einem CardDAV-Server nicht ohne weiteres abgebildet werden.
-Es gibt jedoch in **carddav2fb** folgenden Workaround:
+Es gibt jedoch in **carddav2fb** folgendene Workarounds:
 
+a) Rücksicherung der Attribute aus der Fritz!Box
+Die Kurzwahlen werden mit Start von carddav2fb aus der FRITZ!Box ausgelesen und gespeichert. Zuordnungsmerkmal ist die UID des CardDAV-Servers. Vor der Konvertierung der neuen Daten in das FRITZ!Box-Format werden über UID passende Daten zugeordnet. 
+
+b) Datenquelle CardDAV-Server:
 Um die Kurzwahlnummer selbst im Datensatz zu führen, könnte selbstverständlich jedes ungenutzte Datenfeld verwendet werden. Im Sinne von guter IT sollte jedoch unbedingt ein dafür designiertes Datenfeld verwendet werden.
 
 Der vCard Standard erlaubt optionale Parameter ([RFC-2524, Kap. 5.4](https://tools.ietf.org/html/rfc2425#section-5.4)) die mit "x-" oder "X-" beginnen (siehe auch: [Wikipedia](https://de.wikipedia.org/wiki/VCard#vCard-Erweiterungen)). Ein spezifisches Datenfeld, in diesem Anwendungsfall **X-FB-QUICKDIAL**, kann also dem vCard-Datensatz hinzugefügt werden und sollte auch von jedem CardDAV-Server toleriert werden.
