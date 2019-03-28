@@ -9,4 +9,4 @@ Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
    * Man findet die Credentials auch in [Cardbook](https://addons.thunderbird.net/de/thunderbird/addon/cardbook/) z.B. im Debug-Log
    * Nach einen User-Hinweis: "Die UUID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UUID"
    * Last but not least kann man es in der Konsole von Firefox beim Login auf icloud.com finden.​
-3. Die Serveradresse lautet: `https://contacts.icloud.com:443/[UID]/carddavhome/card/`
+3. Die Serveradresse lautet: `https://contacts.icloud.com:443/[UUID]/carddavhome/card/`
