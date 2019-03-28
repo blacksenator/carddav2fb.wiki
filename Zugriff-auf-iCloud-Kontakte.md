@@ -4,9 +4,9 @@ Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
    * Melde dich bei der Verwaltungsseite für deine Apple ID an
    * Im Bereich "Sicherheit" unter "Anwendungsspezifische Passwörter" auf "Passwort erstellen" gehen. Es bietet sich z.B. die Kennung "CardDAV" o.ä. an. ACHTUNG! Das generiertes Passwort sofort kopieren und sichern - man es sich nicht noch einmal anzeigen lassen.
    * Den weiteren Anweisungen auf dem Bildschirm folgen.
-2. Man muss seine UID (UniqueID) kennen bzw. herausfinden. Dazu gibt es verschiedene Wege:
+2. Man muss seine UID (unique identifier) kennen bzw. herausfinden. Dazu gibt es verschiedene Wege:
    * Mit diesem [Tool](https://github.com/muhlba91/icloud/blob/master/groovy_java/gui-2.1.0.zip) können die Credentials angezeigt werden.
    * Man findet die Credentials auch in [Cardbook](https://addons.thunderbird.net/de/thunderbird/addon/cardbook/) z.B. im Debug-Log
-   * Nach einen User-Hinweis: Die UID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UniqueID!
+   * Nach einen User-Hinweis: "Die UID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UID"
    * Last but not least kann man es in der Konsole von Firefox beim Login auf icloud.com finden.​
 3. Die Serveradresse lautet: `https://contacts.icloud.com:443/[UID]/carddavhome/card/`
