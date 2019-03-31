@@ -12,3 +12,6 @@ Es gibt für den internen Speicher jedoch folgenden Workaround:
 2. verbinden Sie Sich per ftp (Port 21) über [WinSCP](https://winscp.net/eng/docs/lang:de) mit der FRITZ!Box. User und Passwort ihres FRITZ!Box-Benutzer.
 3. Die mit Fehlermeldung angelegten oder unverknüpften Bilder in `../FRITZ/fonpix/` sind so einfach nicht löschbar.
 Dazu müssen erst die Schreib-/Leserechte für den Ordner und der darin befindlichen JPEGs von "rwxr-xr-x" auf "rwxrwxrwx" geändert werden.
+4. Dann löschen des Ordners "../FRITZ/fonpix/"
+5. Löschen der Datei `\\Fritz-nas\fritz.nas\FRITZ\mediabox\fritznasdb_part.db3` (geht auch unter Windows)
+6. In der FRITZ!Box unter Heimnetz->Speicher (NAS)-> den Datei-Index für internen Speicher neu erstellen (erzeugt eine aktuelle `fritznasdb_part.db3` neu. 
