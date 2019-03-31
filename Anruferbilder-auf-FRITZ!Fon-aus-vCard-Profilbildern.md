@@ -5,3 +5,5 @@ Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 2. Unter `'phonebook'` `'imagepath'` wird der Pfad angegeben, welcher im Telefonbuch auf den Speicherort auf der FRITZ!Box verweist.
 
 Der FRITZ!Box Benutzer muss alle Berechtigungen inkl. ftp-Access haben. Letzteres hat der TR-064 Standard-Benutzer `dslf-conf` nicht.
+
+carddav2fb benutzt als Dateinamen eine Kombination aus Unique ID und Unix-Zeitstempel: `[UID]-[TIMESTAMP].jpg`.
