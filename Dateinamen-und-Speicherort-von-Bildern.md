@@ -1,0 +1,14 @@
+Werden über die GUI der FRITZ!Box Bilder gespeichert - also Anruferbilder oder Hintergrundbilder für Telefongeräte, dann wird als Dateiname der Unix-Zeitstempel und mit Strich verbunden ein fortlaufende(?) Nummer vergeben: `[TIMESTAMP]-[n].jpg`
+
+Das folgende Beispiel `1554027236-1.jpg` ergibt bei [Umrechnung](https://www.unixtime.de/) von `1554027236`: den 31.03.2019 - 12:13:56
+
+* Anruferbilder werden in folgendem Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\[YOUR_USBSTICK]\FRITZ\fonpix`
+* Hintergrundbilder werden in diesem internen Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\FRITZ\fonpix`
+
+Leider führt - z.B. die Auswahl eines Bildes welches nicht JPEG codiert ist - dazu, dass eine Null-Byte Datei an den o.g. Speicherorten erzeugt wird. Während diese und andere Dateileichen auf dem USB-Speicher problemlos gelöscht werden können, funktioniert das im internen Speicher nicht!
+
+Es gibt für den internen Speicher jedoch folgenden Workaround:
+1. legen Sie einen passenden FRITZ!Box-Benutzer (z.b. ftpuser) an mit Zugriffsrechten (schreibend/lesend) zu NAS-Inhalten der o.g.Verzeichnisse
+2. verbinden Sie Sich per ftp (Port 21) über [WinSCP](https://winscp.net/eng/docs/lang:de) mit der FRITZ!Box. User und Passwort ihres FRITZ!Box-Benutzer.
+3. Die mit Fehlermeldung angelegten oder unverknüpften Bilder in `../FRITZ/fonpix/` sind so einfach nicht löschbar.
+Dazu müssen erst die Schreib-/Leserechte für den Ordner und der darin befindlichen JPEGs von "rwxr-xr-x" auf "rwxrwxrwx" geändert werden.
