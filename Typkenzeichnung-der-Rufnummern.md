@@ -1,10 +1,10 @@
 AVM verwendet für die Kennzeichnung der Rufnummern folgende Typen:
 
-* "home" wird im Telefonbuch als **privat** dargestellt
-* "mobile wird im Telefonbuch als **mobil** dargestellt
-* "work" wird im Telefonbuch als **geschäftl.** dargestellt
-* "fax_work" wird im Telefonbuch als **Fax** dargestellt
-* "intern" wird im Telefonbuch als **intern** dargestellt (für carddav2fb irrelevant)
+* `home` wird im Telefonbuch als **privat** dargestellt
+* `mobile` wird im Telefonbuch als **mobil** dargestellt
+* `work` wird im Telefonbuch als **geschäftl.** dargestellt
+* `fax_work` wird im Telefonbuch als **Fax** dargestellt
+* `intern` wird im Telefonbuch als **intern** dargestellt (für carddav2fb irrelevant)
 
 Alle anderen Kennzeichnungen oder Schreibweisen werden im Telefonbuch als **sonstige** dargestellt.
 
