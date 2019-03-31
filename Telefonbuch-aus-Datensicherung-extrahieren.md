@@ -6,4 +6,4 @@ Aus einer Datensicherung (Konfigurationsdatei) kann man Telefonbuchdaten wie fol
 ```
 zu finden ist.
 
-Die Datei einem geeigneten Editor öffnen, diesen Abschnitt markieren, kopieren und HEX [dekodieren](http://www.paulschou.com/tools/xlate/). Den dekodierten Text gleich am Anfang noch an folgender Stelle ergänzen:     `<?xml version="1.0" encoding="utf-8">` -> `<?xml version="1.0" encoding="utf-8"?>` und als XML-Datei speichern. Anschließend kann mit geeigneten Programmen das XML bequem gelesen werden.
+Die Datei einem geeigneten Editor öffnen, diesen Abschnitt markieren, kopieren und HEX [dekodieren](http://www.paulschou.com/tools/xlate/). Den dekodierten Text gleich am Anfang noch an folgender Stelle mitdem `?` ergänzen: `<?xml version="1.0" encoding="utf-8">` -> `<?xml version="1.0" encoding="utf-8"?>` und als XML-Datei speichern. Anschließend kann mit geeigneten Programmen das XML bequem gelesen werden.
