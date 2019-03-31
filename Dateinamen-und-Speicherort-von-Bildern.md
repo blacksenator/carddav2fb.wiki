@@ -14,5 +14,5 @@ Es gibt für den internen Speicher jedoch folgenden Workaround:
 Dazu müssen erst die Schreib-/Leserechte für den Ordner und der darin befindlichen JPEGs von "rwxr-xr-x" auf "rwxrwxrwx" geändert werden (Rechtsklick auf den Ordner und im Kontextmenü "Eigenschaften" auswählen. Darin die Rechte auswählen und "Gruppe, Eigentümer und Rechte rekursiv setzen" wählen).
 4. Dann löschen des Ordners `../fritz.nas/FRITZ/fonpix/`
 5. Löschen der Datei `../fritz.nas/FRITZ/mediabox/fritznasdb_part.db3` (geht auch unter Windows)
-6. In der FRITZ!Box unter Heimnetz->Speicher (NAS)-> den Datei-Index für internen Speicher neu erstellen (erzeugt eine aktuelle `fritznasdb_part.db3` neu.
+6. In der FRITZ!Box unter Heimnetz→Speicher (NAS)→Datei-Index für internen Speicher neu erstellen (erzeugt eine aktuelle `fritznasdb_part.db3` neu.
 Das Verzeichnis `../fritz.nas/FRITZ/fonpix/` legt die Fritz!Box beim nächsten Vorgang zum Speichern von Bildern an.
