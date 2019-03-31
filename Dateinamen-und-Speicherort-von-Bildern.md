@@ -13,7 +13,7 @@ Es gibt für den internen Speicher jedoch folgenden Workaround:
 3. Evtl. zu sichernde Dateien lokal speichern.
 4. Die mit Fehlermeldung angelegten oder unverknüpften Bilder in `../FRITZ/fonpix/` sind so einfach nicht löschbar.
 Dazu müssen erst die Schreib-/Leserechte für den Ordner und der darin befindlichen JPEGs von "rwxr-xr-x" auf "rwxrwxrwx" geändert werden (Rechtsklick auf den Ordner und im Kontextmenü "Eigenschaften" auswählen. Darin die Rechte auswählen und "Gruppe, Eigentümer und Rechte rekursiv setzen" wählen).
-5. Dann löschen des Ordners "../FRITZ/fonpix/"
+5. Dann löschen des Ordners `../FRITZ/fonpix/`
 6. Löschen der Datei `\\Fritz-nas\fritz.nas\FRITZ\mediabox\fritznasdb_part.db3` (geht auch unter Windows)
 7. In der FRITZ!Box unter Heimnetz->Speicher (NAS)-> den Datei-Index für internen Speicher neu erstellen (erzeugt eine aktuelle `fritznasdb_part.db3` neu.
 Das Verzeichnis 
