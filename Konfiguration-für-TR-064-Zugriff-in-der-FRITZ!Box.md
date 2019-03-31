@@ -5,6 +5,4 @@ Zur Nutzung von TR-064 ist es empfohlen dafür eigens einen FRITZ!Box-Benutzter 
 Die TR-064 locations (`<controlURL>`) und services (`<serviceId>`) mit [carddav2fb-Bezug](https://avm.de/fileadmin/user_upload/Global/Service/Schnittstellen/x_contactSCPD.pdf) sind direkt aufrufbar:
 [tr64desc.xml](http://fritz.box:49000/tr64desc.xml)
 
-und verweisen auf die enstsprechenden actions (`<action>`) und arguments (`<argument>`):
-
-[x_contactSCPD.xml](http://fritz.box:49000/x_contactSCPD.xml)
+und verweisen auf die enstsprechenden actions (`<action>`) und arguments (`<argument>`): [x_contactSCPD.xml](http://fritz.box:49000/x_contactSCPD.xml)
