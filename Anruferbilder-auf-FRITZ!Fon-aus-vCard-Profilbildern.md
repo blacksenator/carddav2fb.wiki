@@ -6,4 +6,4 @@ Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 
 Der FRITZ!Box Benutzer muss alle Berechtigungen inkl. ftp-Access haben. Letzteres hat der TR-064 Standard-Benutzer `dslf-conf` nicht.
 
-carddav2fb benutzt als Dateinamen eine Kombination aus Unique ID und Unix-Zeitstempel: `[UID]-[TIMESTAMP].jpg`.
+carddav2fb verwendet, anders als die FRITZ!Box GUI (siehe [hier](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)), als Dateinamen eine Kombination aus Unique ID und Unix-Zeitstempel: `[UID]-[TIMESTAMP].jpg`.
