@@ -16,4 +16,4 @@ Dazu müssen erst die Schreib-/Leserechte für den Ordner und der darin befindli
 5. Dann löschen des Ordners `../FRITZ/fonpix/`
 6. Löschen der Datei `\\Fritz-nas\fritz.nas\FRITZ\mediabox\fritznasdb_part.db3` (geht auch unter Windows)
 7. In der FRITZ!Box unter Heimnetz->Speicher (NAS)-> den Datei-Index für internen Speicher neu erstellen (erzeugt eine aktuelle `fritznasdb_part.db3` neu.
-Das Verzeichnis 
+Das Verzeichnis `../FRITZ/fonpix/` legt die Fritz!Box beim nächsten Vorgang zum Speichern von Bildern an.
