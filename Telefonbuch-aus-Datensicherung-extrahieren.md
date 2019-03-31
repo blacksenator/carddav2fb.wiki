@@ -1,4 +1,4 @@
-Aus einer Datensicherung (Konfigurationsdatei kann man Telefonbuchdaten wie folgt extrahieren: Die *.export Datei enthält neben Abschnitten in Klartext, auch solche die verschlüsselt sind und teilweise HEX codierte Bereiche. Dazu zählt auch der Abschnitt mit Telefonbuchdaten, welcher zwischen den Abschnitten
+Aus einer Datensicherung (Konfigurationsdatei) kann man Telefonbuchdaten wie folgt extrahieren: Die *.export Datei enthält neben Abschnitten in Klartext, auch solche die verschlüsselt sind und teilweise HEX codierte Bereiche. Dazu zählt auch der Abschnitt mit Telefonbuchdaten, welcher zwischen den Abschnitten
 ```
 **** BINFILE:phonebook
 ...
@@ -6,4 +6,4 @@ Aus einer Datensicherung (Konfigurationsdatei kann man Telefonbuchdaten wie folg
 ```
 zu finden ist.
 
-Diesen Abschnitt markieren und HEX [dekodieren](http://www.paulschou.com/tools/xlate/). Den dekodierten Text gleich am Anfang noch an folgender Stelle ergänzen: `<?xml version="1.0" encoding="utf-8">` -> `<?xml version="1.0" encoding="utf-8"?>` und als XML-Datei speichern. Anschließend kann mit geeigneten Programmen das XML bequem gelesen werden.
+Die Datei einem geeigneten Editor öffnen, diesen Abschnitt markieren, kopieren und HEX [dekodieren](http://www.paulschou.com/tools/xlate/). Den dekodierten Text gleich am Anfang noch an folgender Stelle ergänzen: `<?xml version="1.0" encoding="utf-8">` -> `<?xml version="1.0" encoding="utf-8"?>` und als XML-Datei speichern. Anschließend kann mit geeigneten Programmen das XML bequem gelesen werden.
