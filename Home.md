@@ -13,7 +13,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [using vanity numbers](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-in-CardDAV-speichern)
 * [save phone numbers only availible on FRITZ!Box](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben)
 * [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
-* Create a CRON job for regular uploads
+* [create a CRON job for regular uploads](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen)
 
 ## FRITZ!Box know how
 
