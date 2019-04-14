@@ -1,4 +1,4 @@
-Wenn die Profilbilder aus CardDAV-Kontakten als Anruferbilder in einem FRITZ!Fon angezeigt werden sollen, muss carddav2fb mit der Option `-i` ausgeführt werden. Die Bilder werden, sofern im JPEG-Format vorliegend, wenn möglich aus den vCards extrahiert und als [UID].jpg per ftp-Upload auf die FRITZ!Box übertragen. Die Dateinamen entsprechend der UID(UUID) der vCard auf dem CardDAV-Server.
+Wenn die Profilbilder aus CardDAV-Kontakten als Anruferbilder in einem FRITZ!Fon C4 oder C5 angezeigt werden sollen, muss carddav2fb mit der Option `-i` ausgeführt werden. Die Bilder werden, sofern im JPEG-Format vorliegend, wenn möglich aus den vCards extrahiert und als [UID].jpg per ftp-Upload auf die FRITZ!Box übertragen. Die Dateinamen entsprechend der UID(UUID) der vCard auf dem CardDAV-Server.
 
 Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der FRITZ!Box die Bilder gespeichert werden.
