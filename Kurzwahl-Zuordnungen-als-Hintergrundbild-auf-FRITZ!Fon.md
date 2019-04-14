@@ -1,4 +1,4 @@
-Wenn Kurzwahlnummern genutzt werden, kann kann carddav2fb ein Hintergrundbild mit der Zuordnung der Namen zu den Kurzwahltasten auf das FRITZ!Fon laden:
+Wenn [Kurzwahlnummern](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-in-CardDAV-speichern) genutzt werden, kann kann carddav2fb ein Hintergrundbild mit der Zuordnung der Namen zu den Kurzwahltasten auf das FRITZ!Fon laden:
 
 <img align="right" src="https://github.com/BlackSenator/carddav2fb/blob/master/assets/fritzfon.png">
 
