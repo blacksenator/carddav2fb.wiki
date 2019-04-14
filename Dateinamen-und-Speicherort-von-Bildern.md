@@ -1,4 +1,4 @@
-Werden über die GUI der FRITZ!Box Bilder gespeichert - also [Anruferbilder](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern) oder Hintergrundbilder für Telefongeräte, dann wird als Dateiname der Unix-Zeitstempel und mit Strich verbunden ein fortlaufende(?) Nummer vergeben: `[TIMESTAMP]-[n].jpg`
+Werden über die GUI der FRITZ!Box Bilder gespeichert - also [Anruferbilder](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern) oder [Hintergrundbilder](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon) für Telefongeräte, dann wird als Dateiname der Unix-Zeitstempel und mit Strich verbunden ein fortlaufende(?) Nummer vergeben: `[TIMESTAMP]-[n].jpg`
 
 Das folgende Beispiel `1554027236-1.jpg` ergibt bei [Umrechnung](https://www.unixtime.de/) von `1554027236`: den 31.03.2019 - 12:13:56
 
