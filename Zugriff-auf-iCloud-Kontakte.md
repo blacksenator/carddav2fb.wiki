@@ -2,9 +2,9 @@ Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
 
 1. Ein spezifisches Passwort, um die 2FA (Zwei-Faktor-Authorisierung) von Apple zu umgehen:
    * Melde dich bei der [Verwaltungsseite für deine Apple ID](https://appleid.apple.com) an
-   * Im Bereich "Sicherheit" unter "Anwendungsspezifische Passwörter" auf "Passwort erstellen" gehen. Es bietet sich z.B. die Kennung "CardDAV" o.ä. an. ACHTUNG! Das generiertes Passwort sofort kopieren und sichern - man es sich nicht noch einmal anzeigen lassen.
+   * Im Bereich "Sicherheit" unter "Anwendungsspezifische Passwörter" auf "Passwort erstellen" gehen. Es bietet sich z.B. die Kennung "CardDAV" o.ä. an. ACHTUNG! Das generiertes Passwort sofort kopieren und sichern - da man es sich nicht noch einmal anzeigen lassen kann!
    * Den weiteren Anweisungen auf dem Bildschirm folgen.
-2. Man muss seine UUID (unique user identifier) kennen bzw. herausfinden. Dazu gibt es verschiedene Wege:
+2. Man muss seine UUID (unique user identifier) kennen bzw. herausfinden. Interessanter weise gibt es keine Seitens Apple offizielle Quelle (z.B. eine App oder in den Daten eines Apple-Device etc., welches diese Information preis gibt! Es gibt aber zum Glück ein paar andere Wege:
    * Mit diesem [Tool](https://github.com/muhlba91/icloud/blob/master/groovy_java/gui-2.1.0.zip) können die Credentials angezeigt werden.
    * Man findet die Credentials auch in [Cardbook](https://addons.thunderbird.net/de/thunderbird/addon/cardbook/) z.B. im Debug-Log
    * Nach einen User-Hinweis: "Die UUID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UUID"
