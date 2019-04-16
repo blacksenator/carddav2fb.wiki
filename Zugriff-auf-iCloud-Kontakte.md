@@ -1,7 +1,7 @@
 Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
 
 1. Ein spezifisches Passwort, um die 2FA (Zwei-Faktor-Authorisierung) von Apple zu umgehen:
-   * Melde dich bei der Verwaltungsseite für deine Apple ID an
+   * Melde dich bei der [Verwaltungsseite für deine Apple ID](https://appleid.apple.com) an
    * Im Bereich "Sicherheit" unter "Anwendungsspezifische Passwörter" auf "Passwort erstellen" gehen. Es bietet sich z.B. die Kennung "CardDAV" o.ä. an. ACHTUNG! Das generiertes Passwort sofort kopieren und sichern - man es sich nicht noch einmal anzeigen lassen.
    * Den weiteren Anweisungen auf dem Bildschirm folgen.
 2. Man muss seine UUID (unique user identifier) kennen bzw. herausfinden. Dazu gibt es verschiedene Wege:
