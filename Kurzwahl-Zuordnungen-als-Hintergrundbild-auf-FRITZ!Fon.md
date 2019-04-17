@@ -4,7 +4,7 @@ Wenn [Kurzwahlnummern](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box
 Voraussetzungen:
 
 * FRITZ!Fon C4 oder C5
-* Kurzwahlen aus dem Bereich **701 bis **709
+* Kurzwahlen aus dem Bereich **702 bis **709
 * in der Konfiguration ist unter `'fritzbox'` `'fritzfons'` ein oder mehrere der interne Rufnummer(n) angegeben. Beispiel: `'fritzfons' => ['610', '613']`
 * Einstellung im FRITZ!Fon: Einstellungen → Anzeige → Startbildschirme → Klassisch → Optionen → Hintergrundbild
 
