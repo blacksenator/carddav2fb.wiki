@@ -1,7 +1,7 @@
 Um eine laufende Installation aktuelle zu halten ist wie folgt ein Update möglich:
 ```
 cd /your/path/to/carddav2fb
-git pull https://github.com/BlackSenator/carddav2fb
+git pull https://github.com/blacksenator/carddav2fb
 composer install --no-dev
 ```
 Anschließend sollten Sie die config.example.php gegen Ihre config.php abgleichen und ggf. anpasst bzw. ergänzt werden. Dazu ist es ratsam die READ.ME zu lesen und ein Blick in dieses Wiki zu werfen.
