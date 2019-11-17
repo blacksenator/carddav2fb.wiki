@@ -9,8 +9,8 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 
 * [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
 * [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
-* [handling quick dial numbers](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-in-CardDAV-speichern)
-* [handling vanity numbers](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-in-CardDAV-speichern)
+* [handling quick dial numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-sichern)
+* [handling vanity numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-sichern)
 * [handling internal numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-interne-Nummern-sichern)
 * [background image on FRITZ!Fon shows assignment of names to quickdial keys](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon)
 * [save phone numbers only availible on FRITZ!Box](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben)
