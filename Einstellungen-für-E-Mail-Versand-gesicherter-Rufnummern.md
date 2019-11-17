@@ -1,4 +1,6 @@
-Um Rufnummern, die auf der FRITZ!Box ergänzt aber nicht im Upload enthalten sind zu sichern werden diese als VCF-Datei gesendet. Voraussetzung ist die Einstellung [`'forcedupload'`](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben) 'false' in der Konfigurationsdatei.
+Um Rufnummern, die auf der FRITZ!Box ergänzt aber nicht im Upload enthalten sind, zu sichern, können diese als VCF-Datei gesendet werden.
+
+Voraussetzung ist die Einstellung [`'forcedupload'`](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben) 'false' in der Konfigurationsdatei.
 
 Damit die E-Mail(s) gesendet werden können muss der Abschnitt `'replay'` konfiguriert werden. Erforderlich ist dazu sich beim E-Mail Provider über die Serverdaten zu informieren.
 
