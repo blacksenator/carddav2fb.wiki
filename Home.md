@@ -6,6 +6,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 
 ## Basics
 
+* [additional features](https://github.com/blacksenator/carddav2fb/wiki/Zus%C3%A4tzliche-Funktionen)
 * [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
 
 ## Handling features
