@@ -7,6 +7,6 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 * kodiere die gewünschte Funktionalität in einem Feature-Branch Deiner [Git-Umgebung](https://studi.f4.htw-berlin.de/www/help/tutorial/git/)
 * pushe den Branch und stelle einen Pull-Request zurück in den [master von andig](https://github.com/andig/carddav2fb)
 
-3. Ideen:
+Noch nicht realisierte Ideen:
 * Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream, snom; die erforrderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * ...
