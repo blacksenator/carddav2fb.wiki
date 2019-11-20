@@ -2,11 +2,10 @@ Mit **carddav2fb** können zwar beliebig viele CardDAV-Server ausgelesen werden,
 
 Wird die Konfiguration (basierend auf `exmple.config.php`) als `config.php` gespeichert, kann **carddav2fb** direkt aufgreufen werden:
 `/carddav2fb run`
-
 Möchte man mehrere Telefonbücher (unterschiedlich) aktualisieren, dann muss für jedes Zieltelefonbuch eine eigene Konfigurtion angelegt werden in denen sich jeweils die Einträge in 
 ```
 'phonebook' => [
-        'id'        => 0,                // only "0" can store quickdial and vanity numbers
+        'id'        => 0,
         'name'      => 'Telefonbuch',
 ```
 unterscheiden und die Dateien z.B. als `config_0.php`, `config_1.php` ... entsprechend gespeichert werden.
