@@ -8,5 +8,5 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 * pushe den Branch und stelle einen Pull-Request zurück in den [master von andig](https://github.com/andig/carddav2fb)
 
 Noch nicht realisierte Ideen:
-* Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream, snom; die erforrderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
+* Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream, snom; die erforderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * ...
