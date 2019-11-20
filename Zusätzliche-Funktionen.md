@@ -1,5 +1,5 @@
 Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthalten ist, dann gibt es zwei Wege:
-1. im [IP Phone Forum](https://www.ip-phone-forum.de/forums/fritz-box-software.365/) wird das Programm hauptsächlich [hier](https://www.ip-phone-forum.de/threads/carddav-to-fritzbox-2-0-neue-version-verf%C3%BCgbar.298117/) hinsichtlich neuer Features diskutiert
+1. im [IP Phone Forum](https://www.ip-phone-forum.de/forums/andere-software.498/) wird das Programm hauptsächlich [hier](https://www.ip-phone-forum.de/threads/carddav-to-fritzbox-2-0-neue-version-verf%C3%BCgbar.298117/) hinsichtlich neuer Features diskutiert
 
 2. wenn Du PHP programmieren kannst, dann beteilige dich doch an der Entwicklung:
 * wenn noch nicht erfolgt, dann melde Dich hier bei GitHub an
