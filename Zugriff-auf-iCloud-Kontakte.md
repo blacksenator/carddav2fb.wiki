@@ -5,7 +5,7 @@ Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
    * Im Bereich "Sicherheit" unter "Anwendungsspezifische Passwörter" auf "Passwort erstellen" gehen. Es bietet sich z.B. die Kennung "CardDAV" o.ä. an. **ACHTUNG! Das generiertes Passwort sofort kopieren und sichern - da man es sich nicht noch einmal anzeigen lassen kann!** Einzige Alternative: Eintrag löschen und neu erstellen.
    * Den weiteren Anweisungen auf dem Bildschirm folgen.
 2. Man muss seine UUID (unique user identifier) kennen bzw. herausfinden. Interessanterweise gibt es keine Apple Quelle (z.B. eine App oder in den Daten eines Apple-Device etc.), welches diese Information preis gibt! Es gibt aber zum Glück ein paar andere Wege:
-   * Mit diesem [Tool](https://github.com/muhlba91/icloud/blob/master/groovy_java/gui-2.1.0.zip) können die Credentials angezeigt werden.
+   * Mit diesem [Tool](https://github.com/muhlba91/icloud/blob/master/groovy_java/gui-2.1.0.zip) können die Credentials angezeigt werden (meine Empfehlung).
    * Man findet die Credentials auch in [Cardbook](https://addons.thunderbird.net/de/thunderbird/addon/cardbook/) z.B. im Debug-Log
    * Nach einen User-Hinweis: "Die UUID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UUID"
    * Last but not least kann man es in der Konsole von Firefox beim Login auf icloud.com finden.​
