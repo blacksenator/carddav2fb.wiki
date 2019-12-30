@@ -8,6 +8,7 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 * pushe den Branch und stelle einen Pull-Request zurück in den [master von andig](https://github.com/andig/carddav2fb)
 
 
+
 Noch nicht realisierte Ideen:
 * Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream oder snom; die erforderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste enthalten sind. Die übrigen Kontakte kommen in ein zweites Telfonbuch (Background) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist)
