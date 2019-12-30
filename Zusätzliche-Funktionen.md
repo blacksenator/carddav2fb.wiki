@@ -9,6 +9,6 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 
 Noch nicht realisierte Ideen:
 * Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste enthalten sind. Die übrigen Kontakte kommen in ein zweites Telfonbuch (Background) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist)
-* saveCommand: Sicherung des FRITZ!Box Telefonbuch inkl. Anruferbild als VCF-Datei
+* saveCommand: Sicherung des FRITZ!Box Telefonbuch inkl. Anruferbild als VCF-Datei. Das ist ein wenig tricky, weil dabei aus dem einen Namensfeld `realName` die Namensbestandteile, für `FN` und `N` oder `ORG` geparst werden müssen.   
 * Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream oder snom; die erforderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * ...
