@@ -1,4 +1,4 @@
-Apple ignoriert die Verwendung der Eigenschaft [CATEGORIES](https://tools.ietf.org/html/rfc6350#section-6.7.1) und verwendet statt dessen eigene Eigenschaften (`X-...`) um Gruppen abzubilden.
+Apple ignoriert die Eigenschaft [CATEGORIES](https://tools.ietf.org/html/rfc6350#section-6.7.1) und verwendet statt dessen eigene Eigenschaften (`X-...`) um Gruppierungen (Gruppen) abzubilden.
 Für jede definierte Gruppe wird eine eigene vCard erzeugt, welche folgende Kennzeichen hat:
 ```
 BEGIN:VCARD
