@@ -34,6 +34,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [CAPI in Windows registry](https://github.com/BlackSenator/carddav2fb/wiki/CAPI-in-der-Windows-Registry-aktivieren)
 * [usage FRITZ!Fax via VPN](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!fax-%C3%BCber-VPN-Verbindung-nutzen)
 
-## Server access know how
-* [iCloud](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
+## CardDAV server specifics
+* [access to iCloud contacts](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
+* [groups in iCloud contacts]
 
