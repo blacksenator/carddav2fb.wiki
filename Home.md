@@ -5,13 +5,11 @@
 Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in german speaking countries the following sites are only in german available.
 
 ## Basics
-
 * [overview](https://github.com/blacksenator/carddav2fb/wiki/%C3%9Cbersicht)
 * [additional features](https://github.com/blacksenator/carddav2fb/wiki/Zus%C3%A4tzliche-Funktionen)
 * [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
 
 ## Handling features
-
 * [synchronization of more than one telephone book](https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher)
 * [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
 * [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
@@ -23,8 +21,11 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
 * [create a CRON job for regular uploads](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen)
 
-## FRITZ!Box know how
+## CardDAV server specifics
+* [access to iCloud contacts](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
+* [groups in iCloud contacts](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten)
 
+## FRITZ!Box know how
 * [FRITZ!Box standard user](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box)
 * [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
 * [location, file names of images and how to delete them](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)
@@ -33,8 +34,3 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [implement the FRITZ!Box SSL certificate](https://github.com/BlackSenator/carddav2fb/wiki/SSL-Zertifikat-der-FRITZ!Box-installieren)
 * [CAPI in Windows registry](https://github.com/BlackSenator/carddav2fb/wiki/CAPI-in-der-Windows-Registry-aktivieren)
 * [usage FRITZ!Fax via VPN](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!fax-%C3%BCber-VPN-Verbindung-nutzen)
-
-## CardDAV server specifics
-* [access to iCloud contacts](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
-* [groups in iCloud contacts](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten)
-
