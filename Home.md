@@ -36,5 +36,5 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 
 ## CardDAV server specifics
 * [access to iCloud contacts](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
-* [groups in iCloud contacts]
+* [groups in iCloud contacts](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten)
 
