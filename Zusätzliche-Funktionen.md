@@ -8,7 +8,7 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 * pushe den Branch und stelle einen Pull-Request zurück in den [master von andig](https://github.com/andig/carddav2fb)
 
 Vorbereitete Erweiterungen:
-* Umwandlung von Profilbildern, die nicht als JPEG oder PNG vorliegen. Sofern CardDAV-Server z.B. WebP als Speicherformat verwenden kann eine Konvertierung in JPEG ergänzt werden.
+* Umwandlung von Profilbildern, die nicht als JPEG oder PNG vorliegen. Sofern CardDAV-Server z.B. [WebP](https://de.wikipedia.org/wiki/WebP) als Speicherformat verwenden kann eine Konvertierung in JPEG ergänzt werden.
 
 Noch nicht realisierte Ideen:
 * Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon) kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste (nur ausgehend?) enthalten sind. Die übrigen Kontakte kommen in ein zweites Telefonbuch (Hintergrund) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist).
