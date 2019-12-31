@@ -10,7 +10,7 @@ Das man hier auch von lokal laden kann ist eigentlich überflüssig (VCF -> VCF!
 4. **upload**: `php carddav2fb upload phonebook.xml` lädt die XML-Datei auf die FRITZ!Box hoch
 5. [**background-image**](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon): `php carddav2fb background-image` liest das FRITZ!Box-Telefonbuch (erstes) ein; ermittelt die Kurzwahlnummern (quickdial); erzeugt ein passendes Tastatur-Image für Kurzwahlen 2 bis 9 und lädt dies als FRITZ!Fon Hintergrundbild hoch.
 
-Übersicht: der Kommandos und Argumente:
+Übersicht der Kommandos und Argumente:
 
 |Befehl          |-c                |-i            |-l                |-f         |-d             |input file|output file|
 |:---------------|------------------|--------------|------------------|-----------|---------------|-----|-----|
