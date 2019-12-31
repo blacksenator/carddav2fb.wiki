@@ -1,6 +1,6 @@
 # Welcome to my carddav2fb wiki!
 
-**carddav2fb** (CardDAV to FRITZ!Box) is a PHP CardDAV client to read vCards from your CardDAV server(s) and to push them as telephone book onto your FRITZ!Box. As a [cron job](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen) on your Linux system you can keep your Fritz!Box phonebook entries synchronized with the contacts of your address book(s). 
+**carddav2fb** (CardDAV to FRITZ!Box) is a PHP CardDAV client transfer vCards from your CardDAV server(s) as telephone book to your FRITZ!Box. As a [cron job](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen) on your Linux system you can keep your Fritz!Box phonebook entries synchronized with the contacts of your address book(s). 
 
 Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in german speaking countries the following sites are only in german available.
 
