@@ -7,8 +7,11 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 * kodiere die gewünschte Funktionalität in einem Feature-Branch Deiner [Git-Umgebung](https://studi.f4.htw-berlin.de/www/help/tutorial/git/)
 * pushe den Branch und stelle einen Pull-Request zurück in den [master von andig](https://github.com/andig/carddav2fb)
 
+Vorbereitete Erweiterungen:
+* Umwandlung von Profilbildern, die nicht als JPEG oder PNG vorliegen. Sofern CardDAV-Server z.B. WebP als Speicherformat verwenden kann eine Konvertierung in JPEG ergänzt werden.
+
 Noch nicht realisierte Ideen:
-* Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon) kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste (nur ausgehend?) enthalten sind. Die übrigen Kontakte kommen in ein zweites Telfonbuch (Hintergrund) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist).
+* Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon) kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste (nur ausgehend?) enthalten sind. Die übrigen Kontakte kommen in ein zweites Telefonbuch (Hintergrund) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist).
 Vorteil: man scrollt auf dem FRITZ!Fon nur durch wenige Einträge, welche aktuell im Umlauf sind.
 Nachteil: Tante Hilde, der man nur einmal im Jahr zum Geburtstag gratuliert, ist nicht (mehr) im zugeordneten Telefonbuch enthalten (nach dem nächsten Upload aber schon).
 * saveCommand: Sicherung des FRITZ!Box Telefonbuch inkl. Anruferbild als VCF-Datei. Das ist ein wenig tricky, weil dabei aus dem einen Feld `realName` der/die Namen(-sbestandteile) für `FN` und `N` oder `ORG` geparst werden müssen.   
