@@ -17,3 +17,5 @@ Nachteil: Tante Hilde, der man nur einmal im Jahr zum Geburtstag gratuliert, ist
 * saveCommand: Sicherung des FRITZ!Box Telefonbuch inkl. Anruferbild als VCF-Datei. Das ist ein wenig tricky, weil dabei aus dem einen Feld `realName` der/die Namen(-sbestandteile) für `FN` und `N` oder `ORG` geparst werden müssen.   
 * Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream oder snom; die erforderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * ...
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
