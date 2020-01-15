@@ -6,3 +6,5 @@ Die TR-064 locations (`<controlURL>`) und services (`<serviceId>`) mit [carddav2
 [tr64desc.xml](http://fritz.box:49000/tr64desc.xml)
 
 und verweisen auf die enstsprechenden actions (`<action>`) und arguments (`<argument>`): [x_contactSCPD.xml](http://fritz.box:49000/x_contactSCPD.xml)
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#fritzbox-know-how)
