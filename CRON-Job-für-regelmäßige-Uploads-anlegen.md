@@ -4,3 +4,5 @@ Nachfolgend eine Beispieleintrag mit dem carddav2fb jede Nacht um 4:00 Uhr ausge
 ```
 0 4 * * * php /carddav2fb/carddav2fb run
 ````
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
