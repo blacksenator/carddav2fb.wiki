@@ -4,3 +4,5 @@ Diese Daten würden bei einem Upload vom CardDAV-Server überschrieben werden (w
 **carddav2fb** bietet dazu die Rücksicherung dieser internen Nummern aus der FRITZ!Box: Interne Nummern werden mit Start von carddav2fb aus der FRITZ!Box ausgelesen und gespeichert. Da als Zuordnungsmerkmal keine UID des CardDAV-Servers vorliegen kann wird eine eigene UID vergeben. Nach der Konvertierung der neuen Daten in das FRITZ!Box-Format werden diese interen Nummern wieder ergänzt.
 
 Die eingelesenen Daten werden im FRITZ!Box internen Speicher im Ordner `\\Fritz-nas\fritz.nas\FRITZ\mediabox` in der Datei `Attributes.csv` gespeichert. Vorher wird eine evtl. vorhandene Datei gleichen Namens als `Attributes.csv.bak` gesichert.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
