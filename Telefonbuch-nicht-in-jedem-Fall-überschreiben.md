@@ -6,3 +6,5 @@ Im Abschnitt `[phonebook]` in der Konfigurationsdatei gibt es den Eintrag `[forc
 * 'false' - vor dem Upload wird überprüft, ob Rufnummern vorhanden sind, die im Upload nicht enthalten sind. Trifft dies zu, wird zur Sicherung eine E-Mail mit diesen Daten als vcf-Datei versendet*. Bei dieser Einstellung ist es erforderlich, den Abschnitt [`'reply'`](https://github.com/BlackSenator/carddav2fb/wiki/Einstellungen-f%C3%BCr-E-Mail-Versand-gesicherter-Rufnummern) auszufüllen, um den E-Mail-Versand zu ermöglichen.
 
 Sie können anschließend bequem - z.B. am Smartphone - die gesicherten Nummern Ihren Kontakten auf dem CardDAV-Server hinzufügen bzw. neu anlegen. Beim folgenden Upload sind diese dann mit enthalten.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
