@@ -1,8 +1,8 @@
 Nachfolgende FRITZ!Box Modelle erlauben laut AVM Onlinehilfe das Speichern von Anruferbildern (Liste möglicherweise nicht vollständig).
 
-Durch gängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu verwenden und maximal 150 Bilder in der Größe von 240x320 Pixel zu speichern. 
+Durchgängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu verwenden und maximal 150 Bilder in der Größe von 240x320 Pixel zu speichern. 
 
-|Modell|intener Speicher*|
+|Modell|[intener Speicher](https://boxmatrix.info/wiki/FRITZ!Box-Family#FRITZ.21Box_Fon_WLAN)|
 |:-----|----------------:|
 |[7590](https://avm.de/service/fritzbox/fritzbox-7590/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
 |[7583](https://avm.de/service/fritzbox/fritzbox-7583/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
@@ -23,5 +23,3 @@ Durch gängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu
 |[6430](https://avm.de/service/fritzbox/fritzbox-6430-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           128 MB|
 |[5491](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
 |[5490](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
-
-/* Quelle: [boxmatrix.info](https://boxmatrix.info/wiki/FRITZ!Box-Family#FRITZ.21Box_Fon_WLAN)
