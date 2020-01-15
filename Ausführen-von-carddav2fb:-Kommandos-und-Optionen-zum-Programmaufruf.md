@@ -19,3 +19,5 @@ Das man hier auch von lokal laden kann ist eigentlich überflüssig (VCF -> VCF!
 |convert         |file <> config.php|              |                  |           |               |*.vcf|*.xml|
 |upload          |file <> config.php|              |                  |           |               |*.xml|     |
 |background-image|file <> config.php|              |                  |           |               |     |     |
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
