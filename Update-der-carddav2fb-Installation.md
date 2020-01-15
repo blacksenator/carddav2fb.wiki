@@ -15,3 +15,5 @@ Die config.php kann auch abweichend benannt sein. Sie wird dann mit dem [Argumen
 bzw.
 
 `php carddav2fb run -c -i yourconf.php`
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
