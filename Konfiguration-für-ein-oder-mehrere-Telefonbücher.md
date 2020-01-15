@@ -20,7 +20,4 @@ unterscheiden und die Dateien z.B. als `config_0.php`, `config_1.php` ... entspr
 
 Selbstverständlich können dabei die Parameter für z.B. `'conversions'`, `'filters'` oder auch `'server'`unterschiedlich sein, sodass nahezu unbegrenzte Möglichkeiten bestehen, um unterschiedliche Telefonbücher maßzuschneidern.
 
-
-
-
-
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
