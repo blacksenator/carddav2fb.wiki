@@ -18,3 +18,5 @@ Beim ersten Aufruf von Fritz!adr werden sie darauf hingewiesen, dass der Index n
 
 **Troubleshooting:**
 Wenn Sie den Schritt 3 nicht durchgeführt haben bekommen Sie beim ersten Aufruf von Fritz!adr i.d.R. eine kryptische Fehlermeldung angezeigt. Ein erneuter Klick auf die Datei im Explorer startet das Programm und die Daten werden geladen.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
