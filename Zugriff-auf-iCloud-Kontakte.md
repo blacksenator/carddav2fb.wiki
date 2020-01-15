@@ -10,3 +10,5 @@ Für den Zugriff auf iCloud Kontakte sind folgende Voraussetzungen notwendig.
    * Nach einen User-Hinweis: "Die UUID wird im Schlüsselbund (Keychain) angezeigt: Es gibt dort einen Eintrag mit dem Namen der AppleID und vom Typ 'application password' - darin steht unter 'Account' die UUID"
    * Last but not least kann man es in der Konsole von Firefox beim Login auf icloud.com finden.​
 3. Die Serveradresse lautet: `https://contacts.icloud.com:443/[UUID]/carddavhome/card/`
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#carddav-server-specifics)
