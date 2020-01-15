@@ -30,3 +30,5 @@ ORG:Bundesdruckerei
 END:VCARD
 ```
 `GROUPS` kann daher analog `CATEGORIES` n Werte mit Komma getrennt aufweisen, wenn der Kontakt unterschiedlichen Gruppen zugeordnet war.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#carddav-server-specifics)
