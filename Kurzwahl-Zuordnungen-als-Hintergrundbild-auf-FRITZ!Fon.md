@@ -14,3 +14,5 @@ Es besteht folgendes Feature: Statt des Vornamens kann als Alias die Vanity Numm
 Voraussetzung ist, dass in der Konfiguration der Eintrag `'quickdial_alias' => true` gesetzt wird.
 
 Darüber hinaus besteht die Möglichkeit nur dieses Hintergrundbild mit dem command `php carddav2fb background-image` aus dem aktuellen Telefonbuch zu erzeugen und auf das FRITZ!Fon zu übertragen.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
