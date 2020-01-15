@@ -26,3 +26,5 @@ Entsprechend wäre mit dieser Listung
 ```
 
 die Reihefolge in den Kontakten: 'geschäftl.', 'Fax', 'privat' und 'mobil'.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
