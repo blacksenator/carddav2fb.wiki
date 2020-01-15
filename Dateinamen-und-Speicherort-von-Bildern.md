@@ -43,3 +43,5 @@ Das Verzeichnis `../fritz.nas/FRITZ/fonpix/` legt die Fritz!Box beim nächsten V
 |[6430](https://avm.de/service/fritzbox/fritzbox-6430-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           128 MB|
 |[5491](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
 |[5490](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#fritzbox-know-how)
