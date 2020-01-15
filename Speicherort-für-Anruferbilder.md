@@ -2,7 +2,7 @@ Nachfolgende FRITZ!Box Modelle erlauben laut AVM Onlinehilfe das Speichern von A
 
 Durchgängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu verwenden und maximal 150 Bilder in der Größe von 240x320 Pixel zu speichern. 
 
-|Modell|[intener Speicher](https://boxmatrix.info/wiki/FRITZ!Box-Family#FRITZ.21Box_Fon_WLAN)|
+|Modell|[intener Speicher](https://boxmatrix.info/wiki/FRITZ!Box-Family)|
 |:-----|----------------:|
 |[7590](https://avm.de/service/fritzbox/fritzbox-7590/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
 |[7583](https://avm.de/service/fritzbox/fritzbox-7583/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
