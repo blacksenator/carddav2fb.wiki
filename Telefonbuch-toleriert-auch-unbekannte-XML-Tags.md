@@ -21,3 +21,5 @@ Neben den weiteren XML-Tags, die man sich im heruntergeladenen Telefonbuch anseh
 Selbstverständlich können solche Tags von der FRITZ!Box selbst nicht verarbeitet werden - sind also im Telefonbuch nicht sichtbar, trotzdem bleiben solche Tags aus einem Upload erhalten und sind auch noch im anschließenden Download vorhanden.
 
 **Carddav2fb** macht sich dies zunutze, um z.B. die UID (unique ID) der vCard mit `<carddav_uid></carddav_uid>` zu speichern. Diese Information wird u.a. verwendet, um eingebettet Links zu den Anruferbildern zu referenzieren.
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#fritzbox-know-how)
