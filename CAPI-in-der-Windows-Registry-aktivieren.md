@@ -1,1 +1,3 @@
-Um die FRITZ!fax-Software nutzen zu können muss das CAPI (Common ISDN Application Programming Interface) aktiviert sein. Damit gibt es unter Windows manchmal Schwierigkeiten. Eine Lösung ist, den Registry-Eintrag **HKEY_LOCAL_MACHINE\SOFTWARE\AVM\AVMIGDCTRL\FoundFritzBoxes** auf die Adresse der Fritz!Box zu setzen: z.B. 192.168.178.1 
+Um die FRITZ!fax-Software nutzen zu können muss das CAPI (Common ISDN Application Programming Interface) aktiviert sein. Damit gibt es unter Windows manchmal Schwierigkeiten. Eine Lösung ist, den Registry-Eintrag **HKEY_LOCAL_MACHINE\SOFTWARE\AVM\AVMIGDCTRL\FoundFritzBoxes** auf die Adresse der Fritz!Box zu setzen: z.B. 192.168.178.1
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#fritzbox-know-how)
