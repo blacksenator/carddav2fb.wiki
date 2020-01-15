@@ -24,4 +24,4 @@ Durch gängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu
 |[5491](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
 |[5490](https://avm.de/service/fritzbox/fritzbox-6591-cable/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
 
-* Quelle: [boxmatrix.info](https://boxmatrix.info/wiki/FRITZ!Box-Family#FRITZ.21Box_Fon_WLAN)
+/* Quelle: [boxmatrix.info](https://boxmatrix.info/wiki/FRITZ!Box-Family#FRITZ.21Box_Fon_WLAN)
