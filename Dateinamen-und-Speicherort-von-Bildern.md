@@ -1,6 +1,6 @@
 Nachfolgende FRITZ!Box Modelle erlauben laut AVM Onlinehilfe das Speichern von Anruferbildern (Liste möglicherweise nicht vollständig).
 
-Durchgängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu verwenden und maximal 150 Bilder in der Größe von 240x320 Pixel zu speichern. 
+Durchgängig wird empfohlen zur Speicherung einen zusätzlichen USB-Speicher zu verwenden und maximal **150** Bilder in der Größe von **240x320 Pixel** zu speichern. 
 
 |Modell|[intener Speicher](https://boxmatrix.info/wiki/FRITZ!Box-Family)|
 |:-----|----------------:|
