@@ -10,7 +10,7 @@ Sollte **carddav2fb** etwas können, was derzeit nicht im Funktionsumfang enthal
 Vorbereitete Erweiterungen:
 * Umwandlung von Profilbildern, die nicht als JPEG oder PNG vorliegen. Sofern CardDAV-Server z.B. [WebP](https://de.wikipedia.org/wiki/WebP) oder [HEIF](https://de.wikipedia.org/wiki/High_Efficiency_Image_File_Format) als Speicherformat verwenden, kann - sofern mit PHP möglich - eine Konvertierung in JPEG ergänzt werden.
 
-Noch nicht realisierte Ideen:
+Noch nicht produktiv verfügbare Ideen (Prototypen auf der Werkbank):
 * Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon) kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste (nur ausgehend?) enthalten sind. Die übrigen Kontakte kommen in ein zweites Telefonbuch (Hintergrund) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist).
 Vorteil: man scrollt auf dem FRITZ!Fon nur durch wenige Einträge, welche aktuell im Umlauf sind.
 Nachteil: Tante Hilde, der man nur einmal im Jahr zum Geburtstag gratuliert, ist nicht (mehr) im zugeordneten Telefonbuch enthalten (nach dem nächsten Upload aber schon).
