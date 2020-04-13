@@ -9,7 +9,7 @@ Das folgende Beispiel `1554027236-1.jpg` ergibt bei [Umrechnung](https://www.uni
 * Anruferbilder werden in folgendem Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\[YOUR_USBSTICK]\FRITZ\fonpix`. FRITZ!Boxen mit internem Speicher >= 512 MB (?) erlauben offenbar undokumentiert das Speichern auch ohne USB-Stick. Dann wird das gleiche Verzeichnis wie nachfolgend verwendet:
 * Hintergrundbilder werden in diesem internen Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\FRITZ\fonpix`
 
-Leider führt - z.B. die Auswahl eines Bildes welches nicht JPEG codiert ist - dazu, dass eine Null-Byte Datei an den o.g. Speicherorten erzeugt wird. Während diese und andere Dateileichen auf dem USB-Speicher problemlos gelöscht werden können, funktioniert das im internen Speicher nicht!
+Leider führt - z.B. die Auswahl eines Bildes, welches nicht JPEG codiert ist - dazu, dass eine Null-Byte Datei an den o.g. Speicherorten erzeugt wird. Während diese und andere Dateileichen auf dem USB-Speicher problemlos gelöscht werden können, funktioniert das im internen Speicher nicht!
 
 Es gibt für den internen Speicher jedoch folgenden Workaround:
 1. Verbinden Sie Sich per ftp (Port 21) über [WinSCP](https://winscp.net/eng/docs/lang:de) mit der FRITZ!Box. User und Passwort des FRITZ!Box-Benutzers z.B. "ftpuser". Der FRITZ!Box-Benutzer braucht Zugriffsrechte lesend/schreibend zu NAS-Inhalten der o.g. Verzeichnisse.
