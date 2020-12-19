@@ -35,6 +35,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [location, file names of images and how to delete them](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)
 * [additional tags in the phone book](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-toleriert-auch-unbekannte-XML-Tags)
 * [extract phonebook from settings file](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-aus-Datensicherung-extrahieren)
+* [bind local CardDAV server without valid certificate](https://github.com/blacksenator/carddav2fb/wiki/CardDAV-Server-ohne-Zertifikat-im-eigenen-Netz-mit-FRITZ!Box-synchronisieren)
 * [implement the FRITZ!Box SSL certificate](https://github.com/BlackSenator/carddav2fb/wiki/SSL-Zertifikat-der-FRITZ!Box-installieren)
 * [CAPI in Windows registry](https://github.com/BlackSenator/carddav2fb/wiki/CAPI-in-der-Windows-Registry-aktivieren)
 * [usage FRITZ!Fax via VPN](https://github.com/BlackSenator/carddav2fb/wiki/FRITZ!fax-%C3%BCber-VPN-Verbindung-nutzen)
