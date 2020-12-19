@@ -25,6 +25,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [create a CRON job for regular uploads](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen)
 
 ## CardDAV server specifics
+* [general hints to download method](https://github.com/blacksenator/carddav2fb/wiki/Generelle-Hinweise-zur-Download-Methode)
 * [access to iCloud contacts](https://github.com/BlackSenator/carddav2fb/wiki/Zugriff-auf-iCloud-Kontakte)
 * [groups in iCloud contacts](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten)
 * [access to T-Online contacts](https://github.com/blacksenator/carddav2fb/wiki/Zugriff-auf-T-Online-Kontakte)
