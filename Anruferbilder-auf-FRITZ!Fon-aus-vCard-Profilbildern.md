@@ -11,15 +11,16 @@ Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 ```PHP
 'fritzbox' => [
     ...
-    'fonpix'   => '/SanDisk-CruzerBlade-01/FRITZ/fonpix',      // the storage for uploading images
+    'fonpix'   => '/YOURUSBSTICKNAME/FRITZ/fonpix',      // the storage for uploading images
     ...
     ],
 'phonebook' => [
     ...
-    'imagepath'    => 'file:///var/InternerSpeicher/SanDisk-CruzerBlade-01/FRITZ/fonpix/',
+    'imagepath'    => 'file:///var/InternerSpeicher/YOURUSBSTICKNAME/FRITZ/fonpix/',
     ...
     ],
 ```
+Unbedingt die `/` in den Pfadangaben beachten!
 
 Der FRITZ!Box Benutzer muss alle Berechtigungen inkl. ftp-Access haben. Letzteres hat der TR-064 [Standard-Benutzer](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box) `dslf-conf` nicht.
 
