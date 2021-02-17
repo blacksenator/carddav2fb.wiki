@@ -14,12 +14,13 @@ Das man hier auch von lokal laden kann ist eigentlich überflüssig (VCF -> VCF!
 Übersicht der Kommandos und Argumente:
 
 |Befehl          |-c                |-i            |-l                |-f         |-d             |input file|output file|
-|:---------------|------------------|--------------|------------------|-----------|---------------|-----|-----|
-|run             |file <> config.php|image download|load local file(s)|           |               |     |     |
-|download        |file <> config.php|image download|load local file(s)|use filters|dissolve groups|     |*.vcf|
-|convert         |file <> config.php|              |                  |           |               |*.vcf|*.xml|
-|upload          |file <> config.php|              |                  |           |               |*.xml|     |
-|save            |file <> config.php|image download|                  |           |               |     |*.vcf|
-|background-image|file <> config.php|              |                  |           |               |     |     |
+|:---------------|------------------|--------------|------------------|-----------|---------------|-------|-----|
+|run             |file <> config.php|image download|load local file(s)|           |               |(*.vcf)|     |
+|download        |file <> config.php|image download|load local file(s)|use filters|dissolve groups|(*.vcf)|*.vcf|
+|convert         |file <> config.php|              |                  |           |               |*.vcf  |*.xml|
+|upload          |file <> config.php|              |                  |           |               |*.xml  |     |
+|background-image|file <> config.php|              |                  |           |               |       |     |
+|save            |file <> config.php|image download|                  |           |               |       |*.vcf|
+
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
