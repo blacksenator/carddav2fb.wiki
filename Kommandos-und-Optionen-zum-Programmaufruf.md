@@ -1,5 +1,5 @@
 **carddav2fb** kann in unterschiedlicher Weise aufgerufen werden:
-1. **run**: mit `php carddav2fb run` bzw. `php carddav2fb run -i` läuft das Programm komplett durch (Schritte 2 - 5): download der Daten, Auswahl der Kontakte, Aufbereitung der Zielstruktur (XML) und upload auf die FRITZ!Box. Natürlich ohne die in den nachfolgenden Schritten genannten Zwichenspeicherdateien!
+1. **run**: mit `php carddav2fb run` bzw. `php carddav2fb run -i` läuft das Programm komplett durch (Schritte 2 - 6): download der Daten, Auswahl der Kontakte, Aufbereitung der Zielstruktur (XML) und upload auf die FRITZ!Box ggf. inkl Quickdial-Image (Alles natürlich ohne die in den nachfolgenden Schritten genannten Zwichenspeicherdateien!).
 2. **download**: mit `php carddav2fb download youroutput.vcf` wird der download entsprechend in `youroutput.vcf` geschrieben.
    * mit der Option -d (dissolve) werden bei Daten von einem iCloud-Server die [Gruppen-vCards](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten) aufgelöst und die jeweiligen Gruppen in den entsprechenden vCards in das dann neue Feld GROUPS (analog zu CATEGORIES) geschrieben
    * mit der Option -f werden die definierten Filter aus der config.php gezogen (exclude/include)
