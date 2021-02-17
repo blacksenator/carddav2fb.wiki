@@ -1,4 +1,4 @@
-Diese Version von **carddav2fb** bietet die Möglichkeit zu steuern, ob evtl. neuere Einträge aus dem FRITZ!Box tlefonbuch vorher rückgesichert werden sollen.
+Diese Version von **carddav2fb** bietet die Möglichkeit zu steuern, ob evtl. neuere Einträge aus dem FRITZ!Box Telefonbuch vorher rückgesichert werden sollen.
 
 Im Abschnitt `[phonebook]` in der Konfigurationsdatei gibt es den Eintrag `[forcedupload]`. Damit kann der Upload wie folgt festgelegt werden:
 
