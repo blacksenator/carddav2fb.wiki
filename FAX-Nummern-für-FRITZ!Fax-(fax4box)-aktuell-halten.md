@@ -14,7 +14,7 @@ an.
 
 cardav2fb wird nun beim Upload des Telefonbuches auch das Adressbuch am angegeben Ort aktualisieren (überschreiben).
 
-Beim ersten Aufruf von Fritz!adr werden sie darauf hingewiesen, dass der Index neu erstellt werden muss. Es handelt sich hierbei um die Dateien ´FritzAdr.dbk´ und ´FritzAdr.mdx´, die passend zu den geänderten Daten neu aufgebaut werden müssen.
+Beim ersten Aufruf von Fritz!adr werden sie darauf hingewiesen, dass der Index neu erstellt werden muss. Es handelt sich hierbei um die Dateien `FritzAdr.dbk` und `FritzAdr.mdx`, die passend zu den geänderten Daten neu aufgebaut werden müssen.
 
 **Troubleshooting:**
 Wenn Sie den Schritt 3 nicht durchgeführt haben bekommen Sie beim ersten Aufruf von Fritz!adr i.d.R. eine kryptische Fehlermeldung angezeigt. Ein erneuter Klick auf die Datei im Explorer startet das Programm und die Daten werden geladen.
