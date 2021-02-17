@@ -8,7 +8,7 @@
 Das man hier auch von lokal laden kann ist eigentlich überflüssig (VCF -> VCF!) aber mit den Argumenten kann man "rohe" VCF aus anderen Quellen wie beschrieben verändern. Auch, das die vCards einmal durch den Sabre-Parser laufen kann evtl. für das Aufdecken von Inkonsistenzen in den vCards genutzt werden.
 3. **convert**: mit `php carddav2fb convert youroutput.vcf phonebook.xml` werden die vCards aus der VCF eingelesen und in das FRITZ!Box-Telefonbuchformat konvertiert (entsprechend der conversions aus der config.php) - also der nächste Schritt der in run durchlaufen wird
 4. **upload**: `php carddav2fb upload phonebook.xml` lädt die XML-Datei auf die FRITZ!Box hoch
-5. **save**: `php carddav2fb save phonebook.vcf` oder `php carddav2fb save -i phonebook.vcf` speichert die Telefonbuchkontakte als lokale VCF 
+5. **save**: `php carddav2fb save phonebook.vcf` oder `php carddav2fb save -i phonebook.vcf` speichert die Telefonbuchkontakte der **FRITZ!Box** als lokale VCF 
 6. [**background-image**](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon): `php carddav2fb background-image` liest das FRITZ!Box-Telefonbuch (erstes) ein; ermittelt die Kurzwahlnummern (quickdial); erzeugt ein passendes Tastatur-Image für Kurzwahlen 2 bis 9 und lädt dies als FRITZ!Fon Hintergrundbild hoch.
 
 Übersicht der Kommandos und Argumente:
