@@ -8,6 +8,19 @@ Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
 1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der FRITZ!Box die Bilder gespeichert werden. Üblicherweise auf einem angeschlossenen USB-Stick.
 2. Unter `'phonebook'` `'imagepath'` wird der Pfad angegeben, welcher im Telefonbuch auf den Speicherort auf der FRITZ!Box verweist.
 
+```PHP
+'fritzbox' => [
+    ...
+    'fonpix'   => '/SanDisk-CruzerBlade-01/FRITZ/fonpix',      // the storage for uploading images
+    ...
+    ],
+'phonebook' => [
+    ...
+    'imagepath'    => 'file:///var/InternerSpeicher/SanDisk-CruzerBlade-01/FRITZ/fonpix/',
+    ...
+    ],
+```
+
 Der FRITZ!Box Benutzer muss alle Berechtigungen inkl. ftp-Access haben. Letzteres hat der TR-064 [Standard-Benutzer](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box) `dslf-conf` nicht.
 
 **carddav2fb** verwendet, anders als die FRITZ!Box GUI (siehe [hier](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)), als Dateinamen eine Kombination aus Unique ID und Unix-Zeitstempel: `[UID]-[TIMESTAMP].jpg`.
