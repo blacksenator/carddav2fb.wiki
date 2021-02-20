@@ -6,7 +6,7 @@ Werden über die GUI der FRITZ!Box Bilder gespeichert - also [Anruferbilder](htt
 
 Das folgende Beispiel `1554027236-1.jpg` ergibt bei [Umrechnung](https://www.unixtime.de/) von `1554027236`: den 31.03.2019 - 12:13:56
 
-* Anruferbilder werden in folgendem Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\[YOUR_USBSTICK]\FRITZ\fonpix`. FRITZ!Boxen mit internem Speicher >= 512 MB (?) erlauben das Speichern auch ohne USB-Stick. Dann wird das gleiche Verzeichnis wie nachfolgend verwendet:
+* Anruferbilder werden in folgendem Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\[YOUR_USBSTICK]\FRITZ\fonpix`. FRITZ!Boxen mit internem Speicher >= 512 MB erlauben das Speichern auch ohne USB-Stick. Dann wird das gleiche Verzeichnis wie nachfolgend verwendet:
 * Hintergrundbilder werden in diesem internen Verzeichnis gespeichert: `\\Fritz-nas\fritz.nas\FRITZ\fonpix`
 
 Leider führt - z.B. die Auswahl eines Bildes, welches nicht JPEG codiert ist - dazu, dass eine Null-Byte Datei an den o.g. Speicherorten erzeugt wird. Während diese und andere Dateileichen auf dem USB-Speicher problemlos gelöscht werden können, funktioniert das im internen Speicher nicht!
@@ -31,7 +31,7 @@ Das Verzeichnis `../fritz.nas/FRITZ/fonpix/` legt die Fritz!Box beim nächsten V
 |[7560](https://avm.de/service/fritzbox/fritzbox-7560/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           265 MB|
 |[7530](https://avm.de/service/fritzbox/fritzbox-7530/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
 |[7520](https://avm.de/service/fritzbox/fritzbox-7520/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
-|[7490](https://avm.de/service/fritzbox/fritzbox-7490/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           256 MB|
+|[7490](https://avm.de/service/fritzbox/fritzbox-7490/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
 |[7430](https://avm.de/service/fritzbox/fritzbox-7430/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           128 MB|
 |[7390](https://avm.de/service/fritzbox/fritzbox-7390/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           128 MB|
 |[6890](https://avm.de/service/fritzbox/fritzbox-6890-lte/wissensdatenbank/publication/show/300_Hintergrund-und-Anruferbilder-in-FRITZ-Fon-einrichten/)|           512 MB|
