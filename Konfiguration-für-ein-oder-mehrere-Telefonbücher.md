@@ -1,6 +1,6 @@
 Mit **carddav2fb** können zwar beliebig viele CardDAV-Server ausgelesen werden, jedoch pro `run` nur jeweils ein Telefonbuch auf die FRITZ!Box übertragen werden.
 
-Wird die Konfiguration (basierend auf `exmple.config.php`) als `config.php` gespeichert, kann **carddav2fb** direkt aufgreufen werden:
+Wird die Konfiguration (basierend auf `exmple.config.php`) als `config.php` gespeichert, kann **carddav2fb** direkt aufgerufen werden:
 
 `/carddav2fb run`
 
