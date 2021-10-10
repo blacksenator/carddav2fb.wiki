@@ -11,7 +11,7 @@ Welche Arten von Telefonnummern in welcher Reihenfolge im Telefonbuchkontakt ers
 ],
 ```
 
-Führt dazu, dass erst (sofern vorhanden) alle 'home' (privat), alle 'mobil', alle 'work' (geschäftl.) und dann alle 'fax_work' (FAX) gelistet werden.
+Diese Reihenfolge führt dazu, dass erst (sofern vorhanden) alle Rufnummern mit 'home' (privat), dann alle 'mobil', dnach alle 'work' (geschäftl.) und zuletzt alle 'fax_work' (FAX) gelistet werden.
 Entsprechend wäre mit dieser Listung
 
 ```PHP
@@ -26,5 +26,10 @@ Entsprechend wäre mit dieser Listung
 ```
 
 die Reihefolge in den Kontakten: 'geschäftl.', 'Fax', 'privat' und 'mobil'.
+
+Innerhalb der jeweiligen Telefontypen werden die Rufnummern aufsteigend sortiert. 
+
+Hinweis:
+Wenn [Rufnummern mit wildcards](https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards) konfiguriert wurde (`'wildcardNumber' => true`), dann werden diese immer als Letzte aufgeführt, um zu verhindern, dass unabsichtlich diese im FRITZ!Fon gewählt werden. 
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
