@@ -15,8 +15,4 @@ TEL;TYPE=WORK:0291 / 9955 - 206
 dann wird
 "0291-99550" wird zu "02919955*" dupliziert
 
->                    02919955*     geschäftl
-> Bundesnetzagentur  029199550     geschäftl
->                    02919955206   geschäftl
-
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
