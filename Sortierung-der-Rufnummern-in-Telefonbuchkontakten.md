@@ -1,4 +1,4 @@
-Welche Arten von Telefonnummern in welcher Reihenfolge im Telefonbuchkontakt erscheinen sollen, wird auch in der config.php festgelegt. Dabei entscheidet die Reihenfolge phoneTypes-Werte:
+Welche Typen von Telefonnummern in welcher Reihenfolge im Telefonbuchkontakt erscheinen sollen, wird auch in der config.php festgelegt. Dabei entscheidet die Reihenfolge phoneTypes-Werte:
 
 ```PHP
 'phoneTypes' => [
