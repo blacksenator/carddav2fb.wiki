@@ -4,7 +4,7 @@
 
 The program is controlled via a [configuration file](https://github.com/blacksenator/carddav2fb/wiki#handling-features) (default: config.php) and [additional arguments](https://github.com/blacksenator/carddav2fb/wiki/Kommandos-und-Optionen-zum-Programmaufruf).
 
-Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in german speaking countries the following sites are only in german available.
+Here you find a collection of usefull hints. According to the fact that FRITZ!Box is a more or less a product usually used in German-speaking countries the following sites are only in German available.
 
 ## Basics
 * [overview](https://github.com/blacksenator/carddav2fb/wiki/%C3%9Cbersicht)
