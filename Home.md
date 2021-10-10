@@ -21,6 +21,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [handling internal numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-interne-Nummern-sichern)
 * [background image on FRITZ!Fon shows assignment of names to quickdial keys](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon)
 * [save phone numbers only availible on FRITZ!Box](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben)
+* [simulcast update IP phone adress books](https://github.com/blacksenator/carddav2fb/wiki/Adressb%C3%BCcher-f%C3%BCr-IP-Telefone-aktuell-halten)
 * [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
 * [create a CRON job for regular uploads](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen)
 
