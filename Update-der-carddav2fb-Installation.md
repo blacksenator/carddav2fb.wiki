@@ -4,7 +4,7 @@ cd /your/path/to/carddav2fb
 git pull https://github.com/blacksenator/carddav2fb
 composer update --no-dev
 ```
-Composer hakt meiner Beobachtung nach manchmal ein wenig. Dann hilft es die Datei `composer.lock` und das Verzeichnis `../vendor/` komplett zu löschen. Anschließend mit composer `install --no-dev` die verwendeten Bibliotheken komplett neu zu laden.
+Meiner Beobachtung nach hakt Composer manchmal ein wenig. Dann hilft es, die Datei `composer.lock` und das Verzeichnis `../vendor/` komplett zu löschen. Anschließend mit composer `install --no-dev` die verwendeten Bibliotheken komplett neu zu laden.
 
 Anschließend muss die `config.example.php` gegen die bisherige `config.php` abgleichen und ggf. anpasst bzw. ergänzt werden. Dazu ist es ratsam die READ.ME zu lesen und ein Blick in dieses Wiki zu werfen.
 
