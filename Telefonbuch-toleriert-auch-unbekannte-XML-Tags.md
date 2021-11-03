@@ -16,9 +16,10 @@ Ein Kontakteintrag im FRITZ!Box Telefonbuch hat folgenden minimal notwendigen Au
     </phonebook>
 </phonebooks>
 ```
-Neben den weiteren XML-Tags, die man sich im heruntergeladenen Telefonbuch ansehen kann, können auch beliebige eigene Tags ergänzte werden.
+Neben den weiteren XML-Knoten, die man sich im heruntergeladenen Telefonbuch ansehen kann, können auch beliebige eigene Knoten ergänzte werden.
 
-Selbstverständlich können solche Tags von der FRITZ!Box selbst nicht verarbeitet werden - sind also im Telefonbuch nicht sichtbar, trotzdem bleiben solche Tags aus einem Upload erhalten und sind auch noch im anschließenden Download vorhanden.
+Selbstverständlich können solche Knoten von der FRITZ!Box nicht verarbeitet werden - sind also in der Telefonbuch-Ansicht der GUI nicht sichtbar, trotzdem bleiben solche Knoten aus einem Upload erhalten und sind auch noch im anschließenden Download vorhanden.
+Dies gilt jedoch nicht für den Download eines Telefonbuches per SOAP-Request (TR-064). In diesem sind eigene Knoten nicht mit enthalten
 
 **carddav2fb** macht sich dies zunutze, um z.B. die UID (unique ID) der vCard mit `<carddav_uid></carddav_uid>` zu speichern. Diese Information wird u.a. verwendet, um eingebettet Links zu den Anruferbildern zu referenzieren.
 
