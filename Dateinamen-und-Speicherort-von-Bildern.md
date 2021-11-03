@@ -2,7 +2,7 @@ FRITZ!Box Modelle mit ausreichendem internen Speicher (>= 128 MB ?) erlauben lau
 
 Durchgängig wird empfohlen maximal **150** Bilder in der Größe von **240x320 Pixel** zu speichern. Tatsächlich beträgt die Größe der via GUI hochgeladenen Bilder **480x506 Pixel**. Große Bilder werden bei Upload via GUI entsprechend verkleinert. In der Vergangenheit wurde (für ältere Modelle < 256 MB) vorausgesetzt, dass zur Speicherung einen zusätzlichen USB-Speicher zu verwenden ist.
 
-Werden über die GUI der FRITZ!Box Bilder gespeichert - also [Anruferbilder](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern) oder [Hintergrundbilder](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon) für Telefongeräte, dann wird als Dateiname der Unix-Zeitstempel und mit Strich verbunden ein fortlaufende(?) Nummer vergeben: `[TIMESTAMP]-[n].jpg`
+Werden über die GUI der FRITZ!Box Bilder gespeichert - also [Anruferbilder](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern) oder [Hintergrundbilder](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon) für Telefongeräte, dann wird als Dateiname der Unix-Zeitstempel und mit Strich verbunden eine fortlaufende(?) Nummer vergeben: `[TIMESTAMP]-[n].jpg`
 
 Das folgende Beispiel `1554027236-1.jpg` ergibt bei [Umrechnung](https://www.unixtime.de/) von `1554027236`: den 31.03.2019 - 12:13:56
 
