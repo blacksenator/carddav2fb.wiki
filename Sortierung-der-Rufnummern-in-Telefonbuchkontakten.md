@@ -29,7 +29,7 @@ die Reihefolge in den Kontakten: 'geschäftl.', 'Fax', 'privat' und 'mobil'.
 
 Innerhalb der jeweiligen Telefontypen werden die Rufnummern aufsteigend sortiert. 
 
-Hinweis:
-Wenn [Rufnummern mit wildcards](https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards) konfiguriert wurde (`'wildcardNumber' => true`), dann werden diese immer als Letzte aufgeführt, um zu verhindern, dass unabsichtlich diese im FRITZ!Fon gewählt werden. 
+**Hinweis:**
+Wenn [Rufnummern mit wildcards](https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards) konfiguriert wurde (`'wildcardNumber' => true`), dann werden diese (`work`) **immer(!)** an letzter Stelle aufgeführt, um zu verhindern, dass diese Nummer unabsichtlich im FRITZ!Fon ausgewählt und gewählt wird. 
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
