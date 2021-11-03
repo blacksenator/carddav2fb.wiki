@@ -14,7 +14,6 @@ Noch nicht produktiv verfügbare Ideen (Prototypen auf der Werkbank):
 * Splitt des Upload in zwei Telefonbücher: in das erste (zur Verteilung auf die FRITZ!Fon) kommen die Kontakte aus deinem Upload, deren Rufnummer in der aktuellen Anrufliste (nur ausgehend?) enthalten sind. Die übrigen Kontakte kommen in ein zweites Telefonbuch (Hintergrund) das dann i.d.R. nur zur Anzeige der Anrufer dient (so er/sie/es aktuell nicht im ersten Telefonbuch enthalten ist).
 Vorteil: man scrollt auf dem FRITZ!Fon nur durch wenige Einträge, welche aktuell im Umlauf sind.
 Nachteil: Tante Hilde, der man nur einmal im Jahr zum Geburtstag gratuliert, ist nicht (mehr) im zugeordneten Telefonbuch enthalten (nach dem nächsten Upload aber schon).
-* Export der Kontakte für IP-Schnurtelefone wie z.B. Grandstream oder snom; die erforderlichen XML-Strukturen und grundsätzliche Vorgehensweise ist bereits konzipiert und kann umgesetzt werden sofern Bedarf und Interesse besteht
 * ...
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
