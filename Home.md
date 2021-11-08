@@ -13,17 +13,27 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
 
 ## Handling features
-* [synchronization of more than one telephone book](https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher)
-* [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
-* [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
-* [handling quick dial numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-sichern)
-* [handling vanity numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-sichern)
-* [handling internal numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-interne-Nummern-sichern)
-* [background image on FRITZ!Fon shows assignment of names to quickdial keys](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon)
-* [save phone numbers only availible on FRITZ!Box](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben)
-* [additional central number with wildcard](https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards)
-* [simulcast update IP phone adress books](https://github.com/blacksenator/carddav2fb/wiki/Adressb%C3%BCcher-f%C3%BCr-IP-Telefone-aktuell-halten)
-* [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
+* phonebook features
+  * [synchronization of more than one telephone book](https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher)
+  * [image upload](https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern)
+  * [handling internal numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-interne-Nummern-sichern)
+  * [save phone numbers only availible on FRITZ!Box](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben)
+* contact features
+  * [phone number sorting order](https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten)
+  * [handling quick dial numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Kurzwahlnummern-sichern)
+  * [handling vanity numbers](https://github.com/blacksenator/carddav2fb/wiki/FRITZ!Box-Vanity-Nummern-sichern)
+  * [additional central number with wildcard](https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards)
+* FRITZ!Fon features
+  * [background image on FRITZ!Fon shows assignment of names to quickdial keys](https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon)
+* other features
+  * [simulcast update IP phone adress books](https://github.com/blacksenator/carddav2fb/wiki/Adressb%C3%BCcher-f%C3%BCr-IP-Telefone-aktuell-halten)
+  * [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
+
+## Operation recommendations
+* [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
+* [FRITZ!Box standard user](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box)
+* [location, file names of images and how to delete them](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)
+* [additional tags in the phone book](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-toleriert-auch-unbekannte-XML-Tags)
 * [create a CRON job for regular uploads](https://github.com/BlackSenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen)
 
 ## CardDAV server specifics
@@ -32,11 +42,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * [groups in iCloud contacts](https://github.com/blacksenator/carddav2fb/wiki/Gruppen-in-iCloud-Kontakten)
 * [access to T-Online contacts](https://github.com/blacksenator/carddav2fb/wiki/Zugriff-auf-T-Online-Kontakte)
 
-## FRITZ!Box know how
-* [FRITZ!Box standard user](https://github.com/BlackSenator/carddav2fb/wiki/Der-Standard-User-f%C3%BCr-passwortgesch%C3%BCtzten-Zugriff-auf-die-FRITZ!Box)
-* [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
-* [location, file names of images and how to delete them](https://github.com/BlackSenator/carddav2fb/wiki/Dateinamen-und-Speicherort-von-Bildern)
-* [additional tags in the phone book](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-toleriert-auch-unbekannte-XML-Tags)
+## Other selected FRITZ!Box know how
 * [extract phonebook from settings file](https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-aus-Datensicherung-extrahieren)
 * [bind local CardDAV server without valid certificate](https://github.com/blacksenator/carddav2fb/wiki/CardDAV-Server-ohne-Zertifikat-im-eigenen-Netz-mit-FRITZ!Box-synchronisieren)
 * [implement the FRITZ!Box SSL certificate](https://github.com/BlackSenator/carddav2fb/wiki/SSL-Zertifikat-der-FRITZ!Box-installieren)
