@@ -6,7 +6,7 @@ Nachfolgend eine Beispieleintrag mit dem carddav2fb jede Nacht um 4:00 Uhr "stil
 ```
 Wenn das System in der Lage ist [E-Mails zu versenden](https://tutorials-raspberrypi.de/vom-raspberry-pi-emails-versenden-moeglichkeiten/), dann kann der Eintrag entsprechend so geändert werden:
 ```
-MAILTO="youradress@domain.com"
+MAILTO="your.adress@domain.com"
 0 4 * * * /usr/bin/php /home/fritz/carddav2fb/carddav2fb run
 ```
 
