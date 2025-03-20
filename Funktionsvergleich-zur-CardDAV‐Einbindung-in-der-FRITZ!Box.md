@@ -9,7 +9,7 @@
 |Google Kontakte|ja|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
 |Ein- und Auschluss von Kategorien (CATEGORIES)|nein|ja|ja|
 |Ein- und Auschluss von Gruppen (iCloud)|nein|ja|ja|
-|Namenskonvertierung konfigurierbar|nein (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
+|Namenskonvertierung konfigurierbar|**nein** (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
 |Rufnummernkonvertierung konfigurierbar|nein|ja|ja|
 |[Rufnummerntype-Konvertierung konfigurierbar][3]|nein|ja|ja|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
