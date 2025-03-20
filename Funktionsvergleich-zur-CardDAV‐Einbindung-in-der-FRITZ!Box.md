@@ -17,7 +17,7 @@
 |[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
 |Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|✓|✓|
 |Sicherung und Wiederherstellung von Kurzwahl, Vanity & internen Nummern|nicht erforderlich, da das Telefonbuch nicht überschrieben wird und weil nicht das erste Telefonbuch verwendet wird|✓|✓|
-|[Reihenfolge der Rufnummern(-typen) im Kontakt konfigurierbar][8]|nein|ja|ja|
+|[Reihenfolge der Rufnummern(-typen) im Kontakt konfigurierbar][8]||✓|✓|
 |[Kurzwahlnummern 2 - 9 als Hintergrundbild im FRITZ!Fon][9]||✓|✓|
 |zusätzliche Wildcard-Nummern mit Stern an Stelle der Durchwahl|||[✓][10]|
 |Rückkanal für neue/geänderte Telefonbucheinträge|bidirektionale Synchronisierung (s.o.)||[E-Mail mit geänderter/neuer Rufnummer als vCard-File (VCF)][11]|
