@@ -10,7 +10,7 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]||✓|✓|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
-|Aus ein oder mehreren Quellen verschieden Telefonbücher erstellen||✓|✓|
+|Aus ein oder mehreren Quellen verschiedene Telefonbücher erstellen||✓|✓|
 |lokale VCF verwenden||✓|✓|
 |Google Kontakte|✓|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
 |Ein- und Auschluss von Kategorien (CATEGORIES)||✓|✓|
