@@ -5,8 +5,8 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
 |:------|--------|------------------|----------------------------|
 |Ausführung|auf der FRITZ!Box|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
-|Synchronisierungsrichtung|bidirektional (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
-|Synchronisierungszeitpunkt|einmal pro 24h oder manuell in der FRITZ!Box GUI|beliebig|beliebig|
+|Synchronisierungsrichtung|[bidirektional][7] (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
+|[Synchronisierungszeitpunkt][7]|einmal pro 24h oder manuell ausgelöst in der FRITZ!Box|[beliebig][8]|[beliebig][8]|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen||[✓][2]|[✓][2]|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
@@ -40,6 +40,8 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 [4]: https://avm.de/service/wissensdatenbank/dok/FRITZ-Box-7590/179_Maximale-Anzahl-Telefonbucheintrage-in-Telefonbuchern-der-FRITZ-Box/
 [5]: https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern
 [6]: https://fritzhelp.avm.de/help/de/FRITZ-Box-7590/avm/024p1/hilfe_fon_telefonbucheintrag
+[7]: https://fritz.com/service/wissensdatenbank/dok/FRITZ-Box-7590/1348_Telefonbuch-eines-Online-Anbieters-nutzen/
+[8]: https://github.com/blacksenator/carddav2fb/wiki/CRON-Job-f%C3%BCr-regelm%C3%A4%C3%9Fige-Uploads-anlegen
 [9]: https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon
 [10]: https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards
 [11]: https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben
