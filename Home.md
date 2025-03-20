@@ -28,6 +28,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 * other features
   * [simulcast update IP phone adress books](https://github.com/blacksenator/carddav2fb/wiki/Adressb%C3%BCcher-f%C3%BCr-IP-Telefone-aktuell-halten)
   * [simulcast update fax adress book](https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten)
+  * [email notification about overwriten contacts](https://github.com/blacksenator/carddav2fb/wiki/Einstellungen-f%C3%BCr-E-Mail-Versand-gesicherter-Rufnummern)
 
 ## Operation recommendations
 * [cutomizing TR-064 access](https://github.com/BlackSenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-TR-064-Zugriff-in-der-FRITZ!Box)
