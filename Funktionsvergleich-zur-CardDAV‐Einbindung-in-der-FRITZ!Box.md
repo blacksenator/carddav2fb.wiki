@@ -1,3 +1,5 @@
+Seit Anfang 2020 bietet die FRITZ!OS einen deutlich umfangreichere Möglichkeiten Online-Telefonbücher mit der FRITZ!Box zu synchronisieren. Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkten Einbindung: 
+
 |Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
 |:------|--------|------------------|----------------------------|
 |Ausführung|auf der FRITZ!Box|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
