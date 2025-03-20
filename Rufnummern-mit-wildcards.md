@@ -15,8 +15,8 @@ TEL;TYPE=WORK:0291 / 9955 - 206
 dann wird
 "0291-99550" wird zu "02919955*" dupliziert. Im Kontakt finden sich dann beide Nummern.
 
-Zu beachten ist, dass diese duplizierte Wildcard-Nummer **immer** als letzte Nummer einsortiert wird - unabhängig von der [Sortierreihenfolge][1]
+Zu beachten ist, dass diese duplizierte Wildcard-Nummer **immer** als letzte Nummer einsortiert wird - unabhängig von der festgelegten [Sortierreihenfolge][1] der Telfontypen. Damit wird sichergestellt, dass diese Nummer auf dem FRITZ!Fon nicht aus Versehen gewählt wird.
 
-[1] https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
+[1]:  https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
