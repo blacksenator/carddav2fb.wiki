@@ -18,3 +18,6 @@ Damit die E-Mail(s) gesendet werden können muss der Abschnitt `'replay'` konfig
 ],
 ```
 Die Einstellung `'debug'` sollte nur für einen ersten Test auf '1' - bzw. im Fehlerfall zur Identifikation der Ursache auf '2' gesetzt werden. Sie erhalten dann detailierte Informationen für jeden Versand bzw. Sendeversuch in der Konsole
+
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
