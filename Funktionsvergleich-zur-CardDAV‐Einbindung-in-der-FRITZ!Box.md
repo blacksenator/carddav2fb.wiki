@@ -5,25 +5,25 @@
 |Synchronisierungszeitpunkt|1x 24h oder manuell in der FRITZ!Box GUI|beliebig|beliebig|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]||✓|✓|
-|lokale VCF verwenden|nein|ja|ja|
+|lokale VCF verwenden||✓|✓|
 |Google Kontakte|ja|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
-|Ein- und Auschluss von Kategorien (CATEGORIES)|nein||ja|
-|Ein- und Auschluss von Gruppen (iCloud)|nein|ja|ja|
+|Ein- und Auschluss von Kategorien (CATEGORIES)||✓|✓|
+|Ein- und Auschluss von Gruppen (iCloud)||✓|✓|
 |Namenskonvertierung konfigurierbar|**nein** (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
-|Rufnummernkonvertierung konfigurierbar|nein|ja|ja|
-|[Rufnummerntype-Konvertierung konfigurierbar][3]|nein|ja|ja|
+|Rufnummernkonvertierung konfigurierbar||✓|✓|
+|[Rufnummerntype-Konvertierung konfigurierbar][3]||✓|✓|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
 |[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG, ?|JPEG, PNG|JPEG, PNG|
 |[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
-|Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|ja|ja|
-|Sicherung und Wiederherstellung von Kurzwahl, Vanity & internen Nummern|nicht erforderlich, da das Telefonbuch nicht überschrieben wird und weil nicht das erste Telefonbuch verwendet wird|ja|ja|
+|Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|✓|✓|
+|Sicherung und Wiederherstellung von Kurzwahl, Vanity & internen Nummern|nicht erforderlich, da das Telefonbuch nicht überschrieben wird und weil nicht das erste Telefonbuch verwendet wird|✓|✓|
 |[Reihenfolge der Rufnummern(-typen) im Kontakt konfigurierbar][8]|nein|ja|ja|
-|[Kurzwahlnummern 2 - 9 als Hintergrundbild im FRITZ!Fon][9]|nein|ja|ja|
-|zusätzliche Wildcard-Nummern mit Stern an Stelle der Durchwahl|nein|nein|[ja][10]|
-|Rückkanal für neue/geänderte Telefonbucheinträge|bidirektionale Synchronisierung (s.o.)|nein|[E-Mail mit geänderter/neuer Rufnummer als vCard-File (VCF)][11]|
-|Synchronisierung FRITZ!adr (FRITZ!fax)|nein|nein|[ja][12]|
-|Sicherung in vCard-File (VCF) inkl. Kontaktbilder|nein|nein|ja|
-|Konvertierung in andere Formate (nachgelagerte Telefonbuchformate basierend auf dem FRITZ!Box Telefonbuch)|nein|nein|• [Cisco][13]<br>• [Grandstream][13]<br>• [jFritz (kein IP Phone aber gleiches Format)][13]<br>• [snom][13]<br>• [Yealink][13]|
+|[Kurzwahlnummern 2 - 9 als Hintergrundbild im FRITZ!Fon][9]||✓|✓|
+|zusätzliche Wildcard-Nummern mit Stern an Stelle der Durchwahl|||[✓][10]|
+|Rückkanal für neue/geänderte Telefonbucheinträge|bidirektionale Synchronisierung (s.o.)||[E-Mail mit geänderter/neuer Rufnummer als vCard-File (VCF)][11]|
+|Synchronisierung FRITZ!adr (FRITZ!fax)|||[✓][12]|
+|Sicherung in vCard-File (VCF) inkl. Kontaktbilder|||✓|
+|Konvertierung in andere Formate (nachgelagerte Telefonbuchformate basierend auf dem FRITZ!Box Telefonbuch)|||• [Cisco][13]<br>• [Grandstream][13]<br>• [jFritz (kein IP Phone aber gleiches Format)][13]<br>• [snom][13]<br>• [Yealink][13]|
 
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
