@@ -13,7 +13,7 @@
 |Rufnummernkonvertierung konfigurierbar|nein|ja|ja|
 |[Rufnummerntype-Konvertierung konfigurierbar][3]|nein|ja|ja|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
-|[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG|JPEG, PNG|JPEG, PNG|
+|[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG, ?|JPEG, PNG|JPEG, PNG|
 |[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
 |Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|ja|ja|
 |Sicherung und Wiederherstellung von Kurzwahl, Vanity & internen Nummern|nicht erforderlich, da das Telefonbuch nicht überschrieben wird und weil nicht das erste Telefonbuch verwendet wird|ja|ja|
