@@ -1,4 +1,4 @@
-Diese Version von **cardav2fb** ermöglicht es, nach dem Upload des Telefonbuches auf die FRITZ!Box, auch das Adressbuch für die Nutzung von FRITZ!Fax zu aktualisieren. FRITZ!Fax nutzt dazu FRITZ!adr, eine relativ alte Adressdatenbank-Lösung, welche das dBASE III+ Format verwendet. 
+Diese Version von **cardav2fb** ermöglicht es, nach dem Upload des Telefonbuches auf die FRITZ!Box, auch das Adressbuch für die Nutzung von FRITZ!Fax zu aktualisieren. FRITZ!Fax nutzt dazu FRITZ!adr, eine relativ alte Adressdatenbank, welche das dBASE III+ Format als Datenbank verwendet. 
 
 Zur Vorbereitung sollten bzw. müssen folgende Schritte erfolgen:
 1. Übertragen Sie ggf. Daten aus dem bisher verwendeten FAX-Adressbuch in die Kontakte auf Ihrem CardDAV-Server.
