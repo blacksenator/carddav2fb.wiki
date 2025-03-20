@@ -2,9 +2,8 @@ Seit Anfang 2020 bietet die FRITZ!OS deutlich umfangreichere Möglichkeiten um O
 
 Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkten Einbindung: 
 
-|Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
+|Feature|FRITZ!OS|carddav2fb ([andig][14])|carddav2fb (dieser Fork)|
 |:------|--------|------------------|----------------------------|
-|Ausführung (Netzwerkdevice)|[FRITZ!Box][7]|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
 |Synchronisierungsrichtung|[bidirektional][0] (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
 |[Synchronisierungszeitpunkt][0]|einmal pro 24h oder manuell ausgelöst in der FRITZ!Box|[beliebig][8]|[beliebig][8]|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
@@ -48,3 +47,4 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 [11]: https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben
 [12]: https://github.com/BlackSenator/carddav2fb/wiki/FAX-Nummern-f%C3%BCr-FRITZ!Fax-(fax4box)-aktuell-halten
 [13]: https://github.com/blacksenator/carddav2fb/wiki/Zus%C3%A4tzliche-Funktionen
+[14]: https://github.com/andig/carddav2fb/blob/master/README.md
