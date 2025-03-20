@@ -1,7 +1,7 @@
 Wenn die Profilbilder aus CardDAV-Kontakten als Anruferbilder in einem FRITZ!Fon C4, C5 oder C6 angezeigt werden sollen, muss **carddav2fb** mit der Option `-i` ausgeführt werden. Die Bilder werden, als *.jpg per ftp-Upload auf die FRITZ!Box übertragen.
 
 Folgende Voraussetzungen müssen erfüllt sein:
-1. Die Profilblder liegen im JPEG- oder PNG-Format vor
+1. Die Profilbilder liegen auf dem CardDAV-Server im JPEG- oder PNG-Format vor
 2. Die Bilder sind entweder in der vCard eingebettet oder auf dem gleichen Server liegend verlinkt.
 
 Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
