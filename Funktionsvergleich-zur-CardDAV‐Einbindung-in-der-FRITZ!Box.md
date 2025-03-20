@@ -15,15 +15,16 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Google Kontakte|✓|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
 |Ein- und Auschluss von Kategorien (CATEGORIES)||✓|✓|
 |Ein- und Auschluss von Gruppen (iCloud)||✓|✓|
-|Namenskonvertierung konfigurierbar|**nein** (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
+|Namenskonvertierung konfigurierbar|**nein** (es wird nur **FN** berücksichtigt)|✓ (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|✓ (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
 |Rufnummernkonvertierung konfigurierbar||✓|✓|
 |Rufnummerntype-Konvertierung konfigurierbar||[✓][3]|[✓][3]|
-|[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG, ?|JPEG, PNG|JPEG, PNG|
-|[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
+|[Handhabung von mehr als 9 Rufnummern pro Kontakt][6]||Aufteilung in einen weiteren Kontakt|Aufteilung in einen weiteren Kontakt|
+|Übernahme Kontaktbilder vom Server für FRITZ!Fon|JPEG, ?|[JPEG, PNG][5]|[JPEG, PNG][5]|
+|Übernahme Kontaktbilder aus VCF für FRITZ!Fon|entfällt (s.o.)|[JPEG, PNG][5]|[JPEG, PNG][5]|
 |Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|✓|✓|
 |Sicherung und Wiederherstellung von Kurzwahl, Vanity & internen Nummern|nicht erforderlich, da das Telefonbuch nicht überschrieben wird und weil nicht das erste Telefonbuch verwendet wird|✓|✓|
-|[Reihenfolge der Rufnummern(-typen) im Kontakt konfigurierbar][8]||✓|✓|
-|[Kurzwahlnummern 2 - 9 als Hintergrundbild im FRITZ!Fon][9]||✓|✓|
+|Reihenfolge der Rufnummern(-typen) im Kontakt konfigurierbar||[✓][3]|[✓][3]|
+|Kurzwahlnummern 2 - 9 als Hintergrundbild im FRITZ!Fon||[✓][9]|[✓][9]|
 |zusätzliche Wildcard-Nummern mit Stern an Stelle der Durchwahl|||[✓][10]|
 |Rückkanal für neue/geänderte Telefonbucheinträge|bidirektionale Synchronisierung (s.o.)||[E-Mail mit geänderter/neuer Rufnummer als vCard-File (VCF)][11]|
 |Synchronisierung FRITZ!adr (FRITZ!fax)|||[✓][12]|
@@ -37,9 +38,8 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 [2]: https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher
 [3]: https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
 [4]: https://avm.de/service/wissensdatenbank/dok/FRITZ-Box-7590/179_Maximale-Anzahl-Telefonbucheintrage-in-Telefonbuchern-der-FRITZ-Box/
-[5]: https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern 
-[7]: https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern
-[8]: https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
+[5]: https://github.com/BlackSenator/carddav2fb/wiki/Anruferbilder-auf-FRITZ!Fon-aus-vCard-Profilbildern
+[6]: https://fritzhelp.avm.de/help/de/FRITZ-Box-7590/avm/024p1/hilfe_fon_telefonbucheintrag
 [9]: https://github.com/BlackSenator/carddav2fb/wiki/Kurzwahl-Zuordnungen-als-Hintergrundbild-auf-FRITZ!Fon
 [10]: https://github.com/blacksenator/carddav2fb/wiki/Rufnummern-mit-wildcards
 [11]: https://github.com/BlackSenator/carddav2fb/wiki/Telefonbuch-nicht-in-jedem-Fall-%C3%BCberschreiben
