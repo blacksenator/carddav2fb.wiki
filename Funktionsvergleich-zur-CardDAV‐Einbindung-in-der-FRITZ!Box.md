@@ -1,7 +1,7 @@
 |Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
 |:------|--------|------------------|----------------------------|
 |Ausführung|auf der FRITZ!Box|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
-|Synchronisierungsrichtung|bidirektional (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur download)|unidirektional (nur download)|
+|Synchronisierungsrichtung|bidirektional (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
 |Synchronisierungszeitpunkt|1x 24h oder manuell in der FRITZ!Box GUI|beliebig|beliebig|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]|nein|ja|ja|
