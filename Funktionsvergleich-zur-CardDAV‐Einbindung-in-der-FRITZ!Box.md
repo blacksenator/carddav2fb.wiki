@@ -4,9 +4,9 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 
 |Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
 |:------|--------|------------------|----------------------------|
-|Ausführung|auf der FRITZ!Box|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
-|Synchronisierungsrichtung|[bidirektional][7] (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
-|[Synchronisierungszeitpunkt][7]|einmal pro 24h oder manuell ausgelöst in der FRITZ!Box|[beliebig][8]|[beliebig][8]|
+|Ausführung (Netzwerkdevice)|[FRITZ!Box][7]|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|zusätzliches Device im Netzwerk (NAS, RasbPi, ...)|
+|Synchronisierungsrichtung|[bidirektional][0] (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
+|[Synchronisierungszeitpunkt][0]|einmal pro 24h oder manuell ausgelöst in der FRITZ!Box|[beliebig][8]|[beliebig][8]|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen||[✓][2]|[✓][2]|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
@@ -34,6 +34,7 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
 
+[0]: https://fritzhelp.avm.de/help/de/FRITZ-Box-7590/avm/024p1/hilfe_fon_online_telefonbuch_sync
 [1]: https://de.wikipedia.org/wiki/VCard#Beispiele
 [2]: https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher
 [3]: https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
