@@ -26,6 +26,9 @@
 |Konvertierung in andere Formate
 (nachgelagerte Telefonbuchformate basierend auf dem FRITZ!Box Telefonbuch)|nein|nein|• [Cisco][13]<br>• [Grandstream][13]<br>• [jFritz (kein IP Phone aber gleiches Format)][13]<br>• [snom][13]<br>• [Yealink][13]|
 
+
+[zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
+
 [1]: https://de.wikipedia.org/wiki/VCard#Beispiele
 [2]: https://github.com/blacksenator/carddav2fb/wiki/Konfiguration-f%C3%BCr-ein-oder-mehrere-Telefonb%C3%BCcher
 [3]: https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
