@@ -13,6 +13,10 @@ TEL;TYPE=WORK,PREF:0291-99550
 TEL;TYPE=WORK:0291 / 9955 - 206
 ```
 dann wird
-"0291-99550" wird zu "02919955*" dupliziert
+"0291-99550" wird zu "02919955*" dupliziert. Im Kontakt finden sich dann beide Nummern.
+
+Zu beachten ist, dass diese duplizierte Wildcard-Nummer **immer** als letzte Nummer einsortiert wird - unabhängig von der [Sortierreihenfolge][1]
+
+[1] https://github.com/BlackSenator/carddav2fb/wiki/Sortierung-der-Rufnummern-in-Telefonbuchkontakten
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
