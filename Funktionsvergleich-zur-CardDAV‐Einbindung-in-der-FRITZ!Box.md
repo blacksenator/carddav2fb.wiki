@@ -17,7 +17,7 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Ein- und Auschluss von Gruppen (iCloud)||✓|✓|
 |Namenskonvertierung konfigurierbar|**nein** (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
 |Rufnummernkonvertierung konfigurierbar||✓|✓|
-|[Rufnummerntype-Konvertierung konfigurierbar][3]||✓|✓|
+|Rufnummerntype-Konvertierung konfigurierbar||[✓][3]|[✓][3]|
 |[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG, ?|JPEG, PNG|JPEG, PNG|
 |[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
 |Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|✓|✓|
