@@ -6,7 +6,7 @@
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]|nein|ja|ja|
 |lokale VCF verwenden|nein|ja|ja|
-|Google Kontakte|ja|**nein** (und kommt auch nicht, da Google eine aufwändige Authorisierung verlangt)|**nein** (und kommt auch nicht, da Google eine aufwändige Authorisierung verlang)|
+|Google Kontakte|ja|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
 |Ein- und Auschluss von Kategorien (CATEGORIES)|nein|ja|ja|
 |Ein- und Auschluss von Gruppen (iCloud)|nein|ja|ja|
 |Namenskonvertierung konfigurierbar|nein (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
