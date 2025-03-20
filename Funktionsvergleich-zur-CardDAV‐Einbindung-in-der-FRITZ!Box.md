@@ -23,8 +23,7 @@
 |Rückkanal für neue/geänderte Telefonbucheinträge|bidirektionale Synchronisierung (s.o.)|nein|[E-Mail mit geänderter/neuer Rufnummer als vCard-File (VCF)][11]|
 |Synchronisierung FRITZ!adr (FRITZ!fax)|nein|nein|[ja][12]|
 |Sicherung in vCard-File (VCF) inkl. Kontaktbilder|nein|nein|ja|
-|Konvertierung in andere Formate
-(nachgelagerte Telefonbuchformate basierend auf dem FRITZ!Box Telefonbuch)|nein|nein|• [Cisco][13]<br>• [Grandstream][13]<br>• [jFritz (kein IP Phone aber gleiches Format)][13]<br>• [snom][13]<br>• [Yealink][13]|
+|Konvertierung in andere Formate (nachgelagerte Telefonbuchformate basierend auf dem FRITZ!Box Telefonbuch)|nein|nein|• [Cisco][13]<br>• [Grandstream][13]<br>• [jFritz (kein IP Phone aber gleiches Format)][13]<br>• [snom][13]<br>• [Yealink][13]|
 
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#basics)
