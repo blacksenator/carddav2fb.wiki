@@ -5,9 +5,22 @@ Folgende Voraussetzungen müssen erfüllt sein:
 2. Die Bilder sind entweder in der vCard eingebettet oder auf dem gleichen Server liegend verlinkt.
 
 Nachfolgende Einstellungen sind in der Konfigurationsdatei zu treffen:
-1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der FRITZ!Box die Bilder gespeichert werden. Üblicherweise auf einem angeschlossenen USB-Stick.
+1. Unter `'fritzbox'` `'fonpix'` wird der Pfad zu dem Verzeichnis angegeben, in welchem in der FRITZ!Box die Bilder gespeichert werden. Entweder im internen Speicher der FRITZ!Box oder auf einem angeschlossenen USB-Stick.
 2. Unter `'phonebook'` `'imagepath'` wird der Pfad angegeben, welcher im Telefonbuch auf den Speicherort auf der FRITZ!Box verweist.
 
+```PHP
+'fritzbox' => [
+    ...
+    'fonpix'   => '/FRITZ/fonpix',      // the storage for uploading images
+    ...
+    ],
+'phonebook' => [
+    ...
+    'imagepath'    => 'file:///var/InternerSpeicher/FRITZ/fonpix/',
+    ...
+    ],
+```
+oder auf dem USB-Stick
 ```PHP
 'fritzbox' => [
     ...
