@@ -7,6 +7,6 @@ Es gibt jedoch in **carddav2fb** folgenden Workaround:
 
 Rücksicherung der Attribute innerhalb der Fritz!Box: Die Buchstabenwahlen werden mit Start von **carddav2fb** aus der FRITZ!Box ausgelesen und gespeichert. Zuordnungsmerkmal ist die UID des CardDAV-Servers. Vor der Konvertierung der neuen Daten in das FRITZ!Box-Format werden über UID passende Daten zugeordnet.
 
-Die eingelesenen Daten werden im FRITZ!Box internen Speicher im Ordner `\\Fritz-nas\fritz.nas\FRITZ\mediabox` in der Datei `Attributes.csv` gespeichert. Vorher wird eine evtl. vorhandene Datei gleichen Namens als `Attributes.csv.bak` gesichert.
+Die eingelesenen Daten werden im FRITZ!Box **internen** Speicher im Ordner `\\Fritz-nas\fritz.nas\FRITZ\mediabox` in der Datei `Attributes.csv` gespeichert. Vorher wird eine evtl. bereits vorhandene Datei gleichen Namens als `Attributes.csv.bak` gesichert.
 
 [zurück](https://github.com/blacksenator/carddav2fb/wiki#handling-features)
