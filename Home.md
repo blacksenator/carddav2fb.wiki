@@ -9,6 +9,7 @@ Here you find a collection of usefull hints. According to the fact that FRITZ!Bo
 ## Basics
 * [overview](https://github.com/blacksenator/carddav2fb/wiki/%C3%9Cbersicht)
 * [execute](https://github.com/blacksenator/carddav2fb/wiki/Kommandos-und-Optionen-zum-Programmaufruf)
+* [functional overview and comparison](https://github.com/blacksenator/carddav2fb/wiki/Funktionsvergleich-zur-CardDAV%E2%80%90Einbindung-in-der-FRITZ!Box)
 * [additional features](https://github.com/blacksenator/carddav2fb/wiki/Zus%C3%A4tzliche-Funktionen)
 * [update](https://github.com/BlackSenator/carddav2fb/wiki/Update-der-carddav2fb-Installation)
 
