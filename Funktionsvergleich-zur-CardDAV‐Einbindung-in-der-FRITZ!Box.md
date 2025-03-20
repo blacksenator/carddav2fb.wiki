@@ -9,6 +9,8 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Synchronisierungszeitpunkt|1x 24h oder manuell in der FRITZ!Box GUI|beliebig|beliebig|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
 |[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]||✓|✓|
+|Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
+|Aus ein oder mehreren Quellen verschieden Telefonbücher erstellen||✓|✓|
 |lokale VCF verwenden||✓|✓|
 |Google Kontakte|✓|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlangt)|**nein** (wird nicht implementiert, da Google eine aufwändige Authorisierung verlang)|
 |Ein- und Auschluss von Kategorien (CATEGORIES)||✓|✓|
@@ -16,7 +18,6 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Namenskonvertierung konfigurierbar|**nein** (keine alphabetische Sortierung z.B. nach [Nachnamen, Vornamen], da nur das Attribut **FN** berücksichtigt wird)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|ja (nach diversen Regeln unter Berücksichtigung von FN, N, NICKNAME und ORG)|
 |Rufnummernkonvertierung konfigurierbar||✓|✓|
 |[Rufnummerntype-Konvertierung konfigurierbar][3]||✓|✓|
-|Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
 |[Übernahme Kontaktbilder vom Server für FRITZ!Fon][5]|JPEG, ?|JPEG, PNG|JPEG, PNG|
 |[Übernahme Kontaktbilder aus VCF für FRITZ!Fon][7]|entfällt (s.o.)|JPEG, PNG|JPEG, PNG|
 |Berücksichtigung von Kurzwahl, Vanity & internen Nummern|nein, weil nicht das erste Telefonbuch verwendet wird|✓|✓|
