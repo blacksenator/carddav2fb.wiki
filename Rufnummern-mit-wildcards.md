@@ -1,4 +1,4 @@
-Die FRITZ!Box bietet die Möglichkeit, Anrufer aus dem Telefonbuch zu identifizieren, auch wenn nicht die komplette Nebenstellennummer aufgeführt ist. Voraussetzung ist, dass im Kontakt die Rufnummer nach Vorwahl und Basisnummer mit einem Stern (asterisk) als Platzhalter endet.
+Die FRITZ!Box bietet die Möglichkeit, Anrufer aus dem Telefonbuch zu identifizieren, auch wenn nicht die komplette Nebenstellennummer aufgeführt ist. Voraussetzung ist, dass im Kontakt die Rufnummer nach Vorwahl und Basisnummer mit einem Stern ('*' = asterisk) als Platzhalter endet.
 
 Diese Version von **cardav2fb** ermöglicht es, beim Erstellen des Telefonbuches für die FRITZ!Box solche zusätzlichen FRITZ!Box-spezifischen Rufnummern dem jeweiligen Kontakt hinzuzufügen. Dazu muss in der Konfigurationsdatei der Parameter `'wildcardNumber' => true` gesetzt werden. Damit die richtige Rufnummer entsprechend geändert hinzugefügt werden kann sind folgende Voraussetzungen zu erfüllen:
 1. das Feld Organisation `[ORG]` muss gefüllt sein
