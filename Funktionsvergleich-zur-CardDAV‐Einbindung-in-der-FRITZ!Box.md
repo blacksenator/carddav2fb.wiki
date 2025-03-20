@@ -8,7 +8,7 @@ Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkte
 |Synchronisierungsrichtung|bidirektional (beim Namen wird nur das Attribut **FN** berücksichtigt, also haben Anpassungen hier keine Auswirkungen auf die Attribute **N** und **ORG**)|unidirektional (nur upload)|unidirektional (nur upload)|
 |Synchronisierungszeitpunkt|1x 24h oder manuell in der FRITZ!Box GUI|beliebig|beliebig|
 |[vCard Version][1]|3.0, ?|3.0, 4.0|3.0, 4.0|
-|[Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen][2]||✓|✓|
+|Mehrere Quellen (Server) zu einem Telefonbuch zusammenführen||[✓][2]|[✓][2]|
 |Zieltelefonbuch|nicht das erste (?)|beliebig ([bis zu 10][4])|beliebig ([bis zu 10][4])|
 |Aus ein oder mehreren Quellen verschiedene Telefonbücher erstellen||[✓][2]|[✓][2]|
 |lokale VCF verwenden||✓|✓|
