@@ -1,4 +1,5 @@
 Seit Anfang 2020 bietet die FRITZ!OS deutlich umfangreichere Möglichkeiten um Online-Telefonbücher mit der FRITZ!Box zu synchronisieren. Bis dahin war dies nur auf wenige Provider beschränkt und für generische CardDAV-Server nicht möglich.
+
 Hier finden sie einen Vergleich der Funktionen von **carddav2fb** zu der direkten Einbindung: 
 
 |Feature|FRITZ!OS|carddav2fb (andig)|carddav2fb (mein Fork)|
